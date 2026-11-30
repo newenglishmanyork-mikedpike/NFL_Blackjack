@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T04:31:14.843Z",
+  "updatedAt": "2026-11-30T05:47:44.284Z",
   "season": "2026",
   "statsPublished": true,
   "playersReturned": 1720,
@@ -10114,15 +10114,45 @@
       "touchdowns": 0,
       "gamesPlayed": 1
     },
-    "anthonygoodlow": {
-      "name": "Anthony Goodlow",
-      "team": "LV",
+    "micahparsons": {
+      "name": "Micah Parsons",
+      "team": "GB",
       "touchdowns": 0,
       "gamesPlayed": 1
     },
-    "tristinmccollum": {
-      "name": "Tristin McCollum",
-      "team": "LV",
+    "stephencarlson": {
+      "name": "Stephen Carlson",
+      "team": "CHI",
+      "touchdowns": 0,
+      "gamesPlayed": 1
+    },
+    "keyshaunelliott": {
+      "name": "Keyshaun Elliott",
+      "team": "CHI",
+      "touchdowns": 0,
+      "gamesPlayed": 1
+    },
+    "larryborom": {
+      "name": "Larry Borom",
+      "team": "DET",
+      "touchdowns": 0,
+      "gamesPlayed": 1
+    },
+    "mekhiwingo": {
+      "name": "Mekhi Wingo",
+      "team": "DET",
+      "touchdowns": 0,
+      "gamesPlayed": 1
+    },
+    "masonreiger": {
+      "name": "Mason Reiger",
+      "team": "PHI",
+      "touchdowns": 0,
+      "gamesPlayed": 1
+    },
+    "jacobywindmon": {
+      "name": "Jacoby Windmon",
+      "team": "PIT",
       "touchdowns": 0,
       "gamesPlayed": 1
     },
@@ -10282,45 +10312,15 @@
       "touchdowns": 0,
       "gamesPlayed": 1
     },
-    "micahparsons": {
-      "name": "Micah Parsons",
-      "team": "GB",
+    "anthonygoodlow": {
+      "name": "Anthony Goodlow",
+      "team": "LV",
       "touchdowns": 0,
       "gamesPlayed": 1
     },
-    "stephencarlson": {
-      "name": "Stephen Carlson",
-      "team": "CHI",
-      "touchdowns": 0,
-      "gamesPlayed": 1
-    },
-    "keyshaunelliott": {
-      "name": "Keyshaun Elliott",
-      "team": "CHI",
-      "touchdowns": 0,
-      "gamesPlayed": 1
-    },
-    "larryborom": {
-      "name": "Larry Borom",
-      "team": "DET",
-      "touchdowns": 0,
-      "gamesPlayed": 1
-    },
-    "mekhiwingo": {
-      "name": "Mekhi Wingo",
-      "team": "DET",
-      "touchdowns": 0,
-      "gamesPlayed": 1
-    },
-    "masonreiger": {
-      "name": "Mason Reiger",
-      "team": "PHI",
-      "touchdowns": 0,
-      "gamesPlayed": 1
-    },
-    "jacobywindmon": {
-      "name": "Jacoby Windmon",
-      "team": "PIT",
+    "tristinmccollum": {
+      "name": "Tristin McCollum",
+      "team": "LV",
       "touchdowns": 0,
       "gamesPlayed": 1
     }
