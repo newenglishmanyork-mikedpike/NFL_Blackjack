@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T07:46:46.338Z",
+  "updatedAt": "2026-12-01T01:43:13.481Z",
   "season": "2026",
   "statsPublished": true,
   "playersReturned": 1720,
@@ -758,55 +758,55 @@
       "name": "Baker Mayfield",
       "team": "TB",
       "touchdowns": 6,
-      "gamesPlayed": 7
+      "gamesPlayed": 8
     },
     "buckyirving": {
       "name": "Bucky Irving",
       "team": "TB",
       "touchdowns": 9,
-      "gamesPlayed": 10
+      "gamesPlayed": 11
     },
     "kennygainwell": {
       "name": "Kenny Gainwell",
       "team": "TB",
       "touchdowns": 1,
-      "gamesPlayed": 10
+      "gamesPlayed": 11
     },
     "chrisgodwinjr": {
       "name": "Chris Godwin Jr.",
       "team": "TB",
       "touchdowns": 0,
-      "gamesPlayed": 10
+      "gamesPlayed": 11
     },
     "tezjohnson": {
       "name": "Tez Johnson",
       "team": "TB",
       "touchdowns": 1,
-      "gamesPlayed": 10
+      "gamesPlayed": 11
     },
     "emekaegbuka": {
       "name": "Emeka Egbuka",
       "team": "TB",
       "touchdowns": 3,
-      "gamesPlayed": 8
+      "gamesPlayed": 9
     },
     "tedhurstiii": {
       "name": "Ted Hurst III",
       "team": "TB",
       "touchdowns": 3,
-      "gamesPlayed": 9
+      "gamesPlayed": 10
     },
     "cadeotton": {
       "name": "Cade Otton",
       "team": "TB",
       "touchdowns": 0,
-      "gamesPlayed": 9
+      "gamesPlayed": 10
     },
     "josiahtrotter": {
       "name": "Josiah Trotter",
       "team": "TB",
       "touchdowns": 2,
-      "gamesPlayed": 9
+      "gamesPlayed": 10
     },
     "zyonmccollum": {
       "name": "Zyon McCollum",
@@ -824,7 +824,7 @@
       "name": "Alex Anzalone",
       "team": "TB",
       "touchdowns": 0,
-      "gamesPlayed": 10
+      "gamesPlayed": 11
     },
     "ashawnrobinson": {
       "name": "A'Shawn Robinson",
@@ -842,13 +842,13 @@
       "name": "Keionte Scott",
       "team": "TB",
       "touchdowns": 0,
-      "gamesPlayed": 10
+      "gamesPlayed": 11
     },
     "tykeesmith": {
       "name": "Tykee Smith",
       "team": "TB",
       "touchdowns": 0,
-      "gamesPlayed": 10
+      "gamesPlayed": 11
     },
     "kevinknowles": {
       "name": "Kevin Knowles",
@@ -860,7 +860,7 @@
       "name": "Jacob Parrish",
       "team": "TB",
       "touchdowns": 0,
-      "gamesPlayed": 9
+      "gamesPlayed": 10
     },
     "anthonynelson": {
       "name": "Anthony Nelson",
@@ -872,7 +872,7 @@
       "name": "Al-Quadin Muhammad",
       "team": "TB",
       "touchdowns": 0,
-      "gamesPlayed": 6
+      "gamesPlayed": 7
     },
     "sirvoceadennis": {
       "name": "SirVocea Dennis",
@@ -884,13 +884,13 @@
       "name": "Yaya Diaby",
       "team": "TB",
       "touchdowns": 0,
-      "gamesPlayed": 8
+      "gamesPlayed": 9
     },
     "ruebenbainjr": {
       "name": "Rueben Bain Jr.",
       "team": "TB",
       "touchdowns": 0,
-      "gamesPlayed": 5
+      "gamesPlayed": 6
     },
     "bauersharp": {
       "name": "Bauer Sharp",
@@ -920,7 +920,7 @@
       "name": "Calijah Kancey",
       "team": "TB",
       "touchdowns": 1,
-      "gamesPlayed": 8
+      "gamesPlayed": 9
     },
     "kameronjohnson": {
       "name": "Kameron Johnson",
@@ -938,7 +938,7 @@
       "name": "Chase McLaughlin",
       "team": "TB",
       "touchdowns": 0,
-      "gamesPlayed": 10
+      "gamesPlayed": 11
     },
     "joeburrow": {
       "name": "Joe Burrow",
@@ -2882,7 +2882,7 @@
       "name": "Bryce Young",
       "team": "CAR",
       "touchdowns": 19,
-      "gamesPlayed": 10
+      "gamesPlayed": 11
     },
     "kennypickett": {
       "name": "Kenny Pickett",
@@ -2894,7 +2894,7 @@
       "name": "Chuba Hubbard",
       "team": "CAR",
       "touchdowns": 11,
-      "gamesPlayed": 10
+      "gamesPlayed": 11
     },
     "ajdillon": {
       "name": "AJ Dillon",
@@ -2918,13 +2918,13 @@
       "name": "Tetairoa McMillan",
       "team": "CAR",
       "touchdowns": 4,
-      "gamesPlayed": 10
+      "gamesPlayed": 11
     },
     "darrenwaller": {
       "name": "Darren Waller",
       "team": "CAR",
       "touchdowns": 4,
-      "gamesPlayed": 10
+      "gamesPlayed": 11
     },
     "tommytremble": {
       "name": "Tommy Tremble",
@@ -2942,7 +2942,7 @@
       "name": "Xavier Legette",
       "team": "CAR",
       "touchdowns": 0,
-      "gamesPlayed": 2
+      "gamesPlayed": 3
     },
     "jimmyhornjr": {
       "name": "Jimmy Horn Jr.",
@@ -2954,13 +2954,13 @@
       "name": "Will Lee III",
       "team": "CAR",
       "touchdowns": 0,
-      "gamesPlayed": 8
+      "gamesPlayed": 9
     },
     "devinlloyd": {
       "name": "Devin Lloyd",
       "team": "CAR",
       "touchdowns": 2,
-      "gamesPlayed": 9
+      "gamesPlayed": 10
     },
     "nickscott": {
       "name": "Nick Scott",
@@ -2984,13 +2984,13 @@
       "name": "Derrick Brown",
       "team": "CAR",
       "touchdowns": 0,
-      "gamesPlayed": 10
+      "gamesPlayed": 11
     },
     "jaelanphillips": {
       "name": "Jaelan Phillips",
       "team": "CAR",
       "touchdowns": 0,
-      "gamesPlayed": 7
+      "gamesPlayed": 8
     },
     "princelyumanmielen": {
       "name": "Princely Umanmielen",
@@ -3020,7 +3020,7 @@
       "name": "Tre'von Moehrig",
       "team": "CAR",
       "touchdowns": 0,
-      "gamesPlayed": 10
+      "gamesPlayed": 11
     },
     "trevisgipson": {
       "name": "Trevis Gipson",
@@ -3056,7 +3056,7 @@
       "name": "Brycen Tremayne",
       "team": "CAR",
       "touchdowns": 0,
-      "gamesPlayed": 10
+      "gamesPlayed": 11
     },
     "feleipefranks": {
       "name": "Feleipe Franks",
@@ -3080,19 +3080,19 @@
       "name": "Chau Smith-Wade",
       "team": "CAR",
       "touchdowns": 0,
-      "gamesPlayed": 7
+      "gamesPlayed": 8
     },
     "ryanfitzgerald": {
       "name": "Ryan Fitzgerald",
       "team": "CAR",
       "touchdowns": 0,
-      "gamesPlayed": 10
+      "gamesPlayed": 11
     },
     "sammartin": {
       "name": "Sam Martin",
       "team": "CAR",
       "touchdowns": 0,
-      "gamesPlayed": 10
+      "gamesPlayed": 11
     },
     "deshaunwatson": {
       "name": "Deshaun Watson",
@@ -6302,7 +6302,7 @@
       "name": "John Metchie III",
       "team": "CAR",
       "touchdowns": 1,
-      "gamesPlayed": 9
+      "gamesPlayed": 10
     },
     "jackstrand": {
       "name": "Jack Strand",
@@ -7334,7 +7334,7 @@
       "name": "Tyrel Dodson",
       "team": "CAR",
       "touchdowns": 0,
-      "gamesPlayed": 7
+      "gamesPlayed": 8
     },
     "patrickjonesii": {
       "name": "Patrick Jones II",
@@ -7364,7 +7364,7 @@
       "name": "Anthony Tyus III",
       "team": "CAR",
       "touchdowns": 1,
-      "gamesPlayed": 7
+      "gamesPlayed": 8
     },
     "shedeursanders": {
       "name": "Shedeur Sanders",
@@ -7736,7 +7736,7 @@
       "name": "Ifeatu Melifonwu",
       "team": "TB",
       "touchdowns": 0,
-      "gamesPlayed": 6
+      "gamesPlayed": 7
     },
     "kokieft": {
       "name": "Ko Kieft",
@@ -8084,7 +8084,7 @@
       "name": "Sean Tucker",
       "team": "TB",
       "touchdowns": 2,
-      "gamesPlayed": 5
+      "gamesPlayed": 6
     },
     "grahambarton": {
       "name": "Graham Barton",
@@ -8876,7 +8876,7 @@
       "name": "Tershawn Wharton",
       "team": "CAR",
       "touchdowns": 0,
-      "gamesPlayed": 6
+      "gamesPlayed": 7
     },
     "tannermckee": {
       "name": "Tanner McKee",
