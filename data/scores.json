@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-08T02:18:18.787Z",
+  "updatedAt": "2026-12-08T18:01:31.407Z",
   "season": "2026",
   "statsPublished": true,
-  "playersReturned": 1740,
+  "playersReturned": 1742,
   "players": {
     "drakemaye": {
       "name": "Drake Maye",
@@ -235,7 +235,7 @@
     "ajbarner": {
       "name": "AJ Barner",
       "team": "SEA",
-      "touchdowns": 4,
+      "touchdowns": 5,
       "gamesPlayed": 12
     },
     "rashidshaheed": {
@@ -278,7 +278,7 @@
       "name": "Uchenna Nwosu",
       "team": "SEA",
       "touchdowns": 0,
-      "gamesPlayed": 8
+      "gamesPlayed": 9
     },
     "devonwitherspoon": {
       "name": "Devon Witherspoon",
@@ -362,7 +362,7 @@
       "name": "Michael Dickson",
       "team": "SEA",
       "touchdowns": 0,
-      "gamesPlayed": 11
+      "gamesPlayed": 12
     },
     "brockpurdy": {
       "name": "Brock Purdy",
@@ -5438,7 +5438,7 @@
       "name": "Hunter Luepke",
       "team": "DAL",
       "touchdowns": 0,
-      "gamesPlayed": 10
+      "gamesPlayed": 11
     },
     "emaridemercado": {
       "name": "Emari Demercado",
@@ -5474,7 +5474,7 @@
       "name": "Luke Schoonmaker",
       "team": "DAL",
       "touchdowns": 0,
-      "gamesPlayed": 5
+      "gamesPlayed": 6
     },
     "jonathanmingo": {
       "name": "Jonathan Mingo",
@@ -5498,13 +5498,13 @@
       "name": "Shavon Revel Jr.",
       "team": "DAL",
       "touchdowns": 0,
-      "gamesPlayed": 9
+      "gamesPlayed": 10
     },
     "donovanezeiruaku": {
       "name": "Donovan Ezeiruaku",
       "team": "DAL",
       "touchdowns": 0,
-      "gamesPlayed": 10
+      "gamesPlayed": 11
     },
     "jalenthompson": {
       "name": "Jalen Thompson",
@@ -5528,7 +5528,7 @@
       "name": "DeMarvion Overshown",
       "team": "DAL",
       "touchdowns": 0,
-      "gamesPlayed": 6
+      "gamesPlayed": 7
     },
     "jaishawnbarham": {
       "name": "Jaishawn Barham",
@@ -8126,7 +8126,7 @@
       "name": "Elijah Garcia",
       "team": "DAL",
       "touchdowns": 0,
-      "gamesPlayed": 7
+      "gamesPlayed": 8
     },
     "justinbarron": {
       "name": "Justin Barron",
@@ -8318,7 +8318,7 @@
       "name": "Cooper Beebe",
       "team": "DAL",
       "touchdowns": 0,
-      "gamesPlayed": 3
+      "gamesPlayed": 4
     },
     "tylerbooker": {
       "name": "Tyler Booker",
@@ -8672,13 +8672,13 @@
       "name": "Brandon Pili",
       "team": "SEA",
       "touchdowns": 0,
-      "gamesPlayed": 4
+      "gamesPlayed": 5
     },
     "tyriceknight": {
       "name": "Tyrice Knight",
       "team": "SEA",
       "touchdowns": 0,
-      "gamesPlayed": 4
+      "gamesPlayed": 5
     },
     "tuatagovailoa": {
       "name": "Tua Tagovailoa",
@@ -9500,7 +9500,7 @@
       "name": "Marist Liufau",
       "team": "DAL",
       "touchdowns": 0,
-      "gamesPlayed": 2
+      "gamesPlayed": 3
     },
     "tylerguyton": {
       "name": "Tyler Guyton",
@@ -10443,6 +10443,18 @@
       "team": "HOU",
       "touchdowns": 0,
       "gamesPlayed": 1
+    },
+    "samhowell": {
+      "name": "Sam Howell",
+      "team": "DAL",
+      "touchdowns": 0,
+      "gamesPlayed": 1
+    },
+    "nickkallerup": {
+      "name": "Nick Kallerup",
+      "team": "SEA",
+      "touchdowns": 0,
+      "gamesPlayed": 1
     }
   },
   "teams": {
@@ -10488,8 +10500,8 @@
     },
     "DAL": {
       "name": "Dallas Cowboys",
-      "playedGames": 12,
-      "gamesRemaining": 5
+      "playedGames": 13,
+      "gamesRemaining": 4
     },
     "DEN": {
       "name": "Denver Broncos",
@@ -10583,8 +10595,8 @@
     },
     "SEA": {
       "name": "Seattle Seahawks",
-      "playedGames": 11,
-      "gamesRemaining": 6
+      "playedGames": 12,
+      "gamesRemaining": 5
     },
     "SF": {
       "name": "San Francisco 49ers",
