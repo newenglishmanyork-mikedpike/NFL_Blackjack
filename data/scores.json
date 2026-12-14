@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T02:56:41.327Z",
+  "updatedAt": "2026-12-14T07:22:27.283Z",
   "season": "2026",
   "statsPublished": true,
   "playersReturned": 1763,
@@ -3487,13 +3487,13 @@
     "joshallen": {
       "name": "Josh Allen",
       "team": "BUF",
-      "touchdowns": 28,
+      "touchdowns": 32,
       "gamesPlayed": 13
     },
     "jamescookiii": {
       "name": "James Cook III",
       "team": "BUF",
-      "touchdowns": 13,
+      "touchdowns": 14,
       "gamesPlayed": 13
     },
     "raydavis": {
@@ -3517,13 +3517,13 @@
     "djmoore": {
       "name": "DJ Moore",
       "team": "BUF",
-      "touchdowns": 4,
+      "touchdowns": 5,
       "gamesPlayed": 11
     },
     "khalilshakir": {
       "name": "Khalil Shakir",
       "team": "BUF",
-      "touchdowns": 2,
+      "touchdowns": 3,
       "gamesPlayed": 13
     },
     "joshuapalmer": {
@@ -3620,13 +3620,13 @@
       "name": "Joe Andreessen",
       "team": "BUF",
       "touchdowns": 0,
-      "gamesPlayed": 8
+      "gamesPlayed": 9
     },
     "javonsolomon": {
       "name": "Javon Solomon",
       "team": "BUF",
       "touchdowns": 0,
-      "gamesPlayed": 9
+      "gamesPlayed": 10
     },
     "greggaines": {
       "name": "Greg Gaines",
@@ -3638,13 +3638,13 @@
       "name": "DeWayne Carter",
       "team": "BUF",
       "touchdowns": 0,
-      "gamesPlayed": 13
+      "gamesPlayed": 12
     },
     "kelekilatu": {
       "name": "Keleki Latu",
       "team": "BUF",
       "touchdowns": 1,
-      "gamesPlayed": 9
+      "gamesPlayed": 10
     },
     "davisonigbinosun": {
       "name": "Davison Igbinosun",
@@ -3656,7 +3656,7 @@
       "name": "Damar Hamlin",
       "team": "BUF",
       "touchdowns": 0,
-      "gamesPlayed": 12
+      "gamesPlayed": 13
     },
     "deealford": {
       "name": "Dee Alford",
@@ -4285,7 +4285,7 @@
     "jordanlove": {
       "name": "Jordan Love",
       "team": "GB",
-      "touchdowns": 28,
+      "touchdowns": 30,
       "gamesPlayed": 13
     },
     "marshawnlloyd": {
@@ -4303,13 +4303,13 @@
     "christianwatson": {
       "name": "Christian Watson",
       "team": "GB",
-      "touchdowns": 9,
+      "touchdowns": 10,
       "gamesPlayed": 13
     },
     "matthewgolden": {
       "name": "Matthew Golden",
       "team": "GB",
-      "touchdowns": 7,
+      "touchdowns": 8,
       "gamesPlayed": 13
     },
     "tuckerkraft": {
@@ -4322,7 +4322,7 @@
       "name": "Jonnu Smith",
       "team": "GB",
       "touchdowns": 0,
-      "gamesPlayed": 4
+      "gamesPlayed": 5
     },
     "jaydenreed": {
       "name": "Jayden Reed",
@@ -6572,7 +6572,7 @@
       "name": "Ty'Ron Hopper",
       "team": "GB",
       "touchdowns": 0,
-      "gamesPlayed": 10
+      "gamesPlayed": 11
     },
     "anthonycampbell": {
       "name": "Anthony Campbell",
@@ -9973,8 +9973,8 @@
     "tyrellshavers": {
       "name": "Tyrell Shavers",
       "team": "BUF",
-      "touchdowns": 0,
-      "gamesPlayed": 3
+      "touchdowns": 1,
+      "gamesPlayed": 4
     },
     "shaqthompson": {
       "name": "Shaq Thompson",
@@ -10382,7 +10382,7 @@
       "name": "Mazi Smith",
       "team": "GB",
       "touchdowns": 0,
-      "gamesPlayed": 1
+      "gamesPlayed": 2
     },
     "erikmccoy": {
       "name": "Erik McCoy",
@@ -10601,8 +10601,8 @@
     },
     "BUF": {
       "name": "Buffalo Bills",
-      "playedGames": 12,
-      "gamesRemaining": 5
+      "playedGames": 13,
+      "gamesRemaining": 4
     },
     "CAR": {
       "name": "Carolina Panthers",
@@ -10641,8 +10641,8 @@
     },
     "GB": {
       "name": "Green Bay Packers",
-      "playedGames": 12,
-      "gamesRemaining": 5
+      "playedGames": 13,
+      "gamesRemaining": 4
     },
     "HOU": {
       "name": "Houston Texans",
