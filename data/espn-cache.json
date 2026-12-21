@@ -74331,6 +74331,329 @@
           "touchdowns": 0
         }
       }
+    },
+    "401873138": {
+      "final": true,
+      "week": 15,
+      "home": "MIN",
+      "away": "DET",
+      "players": {
+        "jaredgoff": {
+          "name": "Jared Goff",
+          "team": "DET",
+          "touchdowns": 0
+        },
+        "jahmyrgibbs": {
+          "name": "Jahmyr Gibbs",
+          "team": "DET",
+          "touchdowns": 2
+        },
+        "jacobsaylors": {
+          "name": "Jacob Saylors",
+          "team": "DET",
+          "touchdowns": 0
+        },
+        "jamesonwilliams": {
+          "name": "Jameson Williams",
+          "team": "DET",
+          "touchdowns": 0
+        },
+        "amonrastbrown": {
+          "name": "Amon-Ra St. Brown",
+          "team": "DET",
+          "touchdowns": 0
+        },
+        "tylerconklin": {
+          "name": "Tyler Conklin",
+          "team": "DET",
+          "touchdowns": 0
+        },
+        "samlaporta": {
+          "name": "Sam LaPorta",
+          "team": "DET",
+          "touchdowns": 0
+        },
+        "isaacteslaa": {
+          "name": "Isaac TeSlaa",
+          "team": "DET",
+          "touchdowns": 0
+        },
+        "devinwhite": {
+          "name": "Devin White",
+          "team": "DET",
+          "touchdowns": 0
+        },
+        "brianbranch": {
+          "name": "Brian Branch",
+          "team": "DET",
+          "touchdowns": 0
+        },
+        "rogermccreary": {
+          "name": "Roger McCreary",
+          "team": "DET",
+          "touchdowns": 0
+        },
+        "rockyasin": {
+          "name": "Rock Ya-Sin",
+          "team": "DET",
+          "touchdowns": 0
+        },
+        "derrickbarnes": {
+          "name": "Derrick Barnes",
+          "team": "DET",
+          "touchdowns": 0
+        },
+        "bobbywagner": {
+          "name": "Bobby Wagner",
+          "team": "DET",
+          "touchdowns": 0
+        },
+        "djreed": {
+          "name": "D.J. Reed",
+          "team": "DET",
+          "touchdowns": 2
+        },
+        "djwonnum": {
+          "name": "DJ Wonnum",
+          "team": "DET",
+          "touchdowns": 0
+        },
+        "derrickmoore": {
+          "name": "Derrick Moore",
+          "team": "DET",
+          "touchdowns": 0
+        },
+        "christianizien": {
+          "name": "Christian Izien",
+          "team": "DET",
+          "touchdowns": 0
+        },
+        "kerbyjoseph": {
+          "name": "Kerby Joseph",
+          "team": "DET",
+          "touchdowns": 0
+        },
+        "mekhiwingo": {
+          "name": "Mekhi Wingo",
+          "team": "DET",
+          "touchdowns": 0
+        },
+        "trevornowaske": {
+          "name": "Trevor Nowaske",
+          "team": "DET",
+          "touchdowns": 0
+        },
+        "andrecisco": {
+          "name": "Andre Cisco",
+          "team": "DET",
+          "touchdowns": 0
+        },
+        "alimmcneill": {
+          "name": "Alim McNeill",
+          "team": "DET",
+          "touchdowns": 0
+        },
+        "taymartin": {
+          "name": "Tay Martin",
+          "team": "DET",
+          "touchdowns": 0
+        },
+        "levionwuzurike": {
+          "name": "Levi Onwuzurike",
+          "team": "DET",
+          "touchdowns": 0
+        },
+        "tyleikwilliams": {
+          "name": "Tyleik Williams",
+          "team": "DET",
+          "touchdowns": 0
+        },
+        "ahmedhassanein": {
+          "name": "Ahmed Hassanein",
+          "team": "DET",
+          "touchdowns": 0
+        },
+        "ericoneill": {
+          "name": "Eric O'Neill",
+          "team": "DET",
+          "touchdowns": 0
+        },
+        "jabarismall": {
+          "name": "Jabari Small",
+          "team": "DET",
+          "touchdowns": 0
+        },
+        "cedrickwilsonjr": {
+          "name": "Cedrick Wilson Jr.",
+          "team": "DET",
+          "touchdowns": 0
+        },
+        "jakebates": {
+          "name": "Jake Bates",
+          "team": "DET",
+          "touchdowns": 0
+        },
+        "jackfox": {
+          "name": "Jack Fox",
+          "team": "DET",
+          "touchdowns": 0
+        },
+        "kirkcousins": {
+          "name": "Kirk Cousins",
+          "team": "MIN",
+          "touchdowns": 3
+        },
+        "aaronjonessr": {
+          "name": "Aaron Jones Sr.",
+          "team": "MIN",
+          "touchdowns": 0
+        },
+        "jordanmason": {
+          "name": "Jordan Mason",
+          "team": "MIN",
+          "touchdowns": 0
+        },
+        "jordanaddison": {
+          "name": "Jordan Addison",
+          "team": "MIN",
+          "touchdowns": 1
+        },
+        "justinjefferson": {
+          "name": "Justin Jefferson",
+          "team": "MIN",
+          "touchdowns": 1
+        },
+        "tjhockenson": {
+          "name": "T.J. Hockenson",
+          "team": "MIN",
+          "touchdowns": 1
+        },
+        "benyurosek": {
+          "name": "Ben Yurosek",
+          "team": "MIN",
+          "touchdowns": 0
+        },
+        "mylesprice": {
+          "name": "Myles Price",
+          "team": "MIN",
+          "touchdowns": 0
+        },
+        "codywhite": {
+          "name": "Cody White",
+          "team": "MIN",
+          "touchdowns": 0
+        },
+        "taifelton": {
+          "name": "Tai Felton",
+          "team": "MIN",
+          "touchdowns": 0
+        },
+        "blakecashman": {
+          "name": "Blake Cashman",
+          "team": "MIN",
+          "touchdowns": 0
+        },
+        "jamespierre": {
+          "name": "James Pierre",
+          "team": "MIN",
+          "touchdowns": 0
+        },
+        "joshuametellus": {
+          "name": "Joshua Metellus",
+          "team": "MIN",
+          "touchdowns": 0
+        },
+        "levidrakerodriguez": {
+          "name": "Levi Drake Rodriguez",
+          "team": "MIN",
+          "touchdowns": 0
+        },
+        "ericwilson": {
+          "name": "Eric Wilson",
+          "team": "MIN",
+          "touchdowns": 0
+        },
+        "dallasturner": {
+          "name": "Dallas Turner",
+          "team": "MIN",
+          "touchdowns": 0
+        },
+        "ivanpacejr": {
+          "name": "Ivan Pace Jr.",
+          "team": "MIN",
+          "touchdowns": 0
+        },
+        "harrisonsmith": {
+          "name": "Harrison Smith",
+          "team": "MIN",
+          "touchdowns": 0
+        },
+        "byronmurphyjr": {
+          "name": "Byron Murphy Jr.",
+          "team": "MIN",
+          "touchdowns": 0
+        },
+        "zemaiahvaughn": {
+          "name": "Zemaiah Vaughn",
+          "team": "MIN",
+          "touchdowns": 0
+        },
+        "jalenredmond": {
+          "name": "Jalen Redmond",
+          "team": "MIN",
+          "touchdowns": 0
+        },
+        "isaiahrodgers": {
+          "name": "Isaiah Rodgers",
+          "team": "MIN",
+          "touchdowns": 0
+        },
+        "jakegolday": {
+          "name": "Jake Golday",
+          "team": "MIN",
+          "touchdowns": 0
+        },
+        "kylevannoy": {
+          "name": "Kyle Van Noy",
+          "team": "MIN",
+          "touchdowns": 0
+        },
+        "elijahwilliams": {
+          "name": "Elijah Williams",
+          "team": "MIN",
+          "touchdowns": 0
+        },
+        "tyrioningramdawkins": {
+          "name": "Tyrion Ingram-Dawkins",
+          "team": "MIN",
+          "touchdowns": 0
+        },
+        "deejaydallas": {
+          "name": "DeeJay Dallas",
+          "team": "MIN",
+          "touchdowns": 0
+        },
+        "chazchambliss": {
+          "name": "Chaz Chambliss",
+          "team": "MIN",
+          "touchdowns": 0
+        },
+        "jayward": {
+          "name": "Jay Ward",
+          "team": "MIN",
+          "touchdowns": 0
+        },
+        "willreichard": {
+          "name": "Will Reichard",
+          "team": "MIN",
+          "touchdowns": 0
+        },
+        "brettthorson": {
+          "name": "Brett Thorson",
+          "team": "MIN",
+          "touchdowns": 0
+        }
+      }
     }
   }
 }

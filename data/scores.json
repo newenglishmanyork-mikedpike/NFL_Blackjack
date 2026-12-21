@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T03:41:16.762Z",
+  "updatedAt": "2026-12-21T05:07:13.519Z",
   "season": "2026",
   "statsPublished": true,
   "playersReturned": 1792,
@@ -732,7 +732,7 @@
     },
     "byronyoung": {
       "name": "Byron Young",
-      "team": "PHI",
+      "team": "LAR",
       "touchdowns": 0,
       "gamesPlayed": 25
     },
@@ -1490,7 +1490,7 @@
       "name": "Alim McNeill",
       "team": "DET",
       "touchdowns": 0,
-      "gamesPlayed": 13
+      "gamesPlayed": 14
     },
     "tylerlacy": {
       "name": "Tyler Lacy",
@@ -4087,7 +4087,7 @@
     "kirkcousins": {
       "name": "Kirk Cousins",
       "team": "MIN",
-      "touchdowns": 29,
+      "touchdowns": 30,
       "gamesPlayed": 15
     },
     "ashtonjeanty": {
@@ -4525,7 +4525,7 @@
     "tjhockenson": {
       "name": "T.J. Hockenson",
       "team": "MIN",
-      "touchdowns": 4,
+      "touchdowns": 5,
       "gamesPlayed": 13
     },
     "josholiver": {
@@ -6362,7 +6362,7 @@
       "name": "Chaz Chambliss",
       "team": "MIN",
       "touchdowns": 0,
-      "gamesPlayed": 8
+      "gamesPlayed": 9
     },
     "jayward": {
       "name": "Jay Ward",
@@ -10594,9 +10594,51 @@
       "touchdowns": 0,
       "gamesPlayed": 1
     },
-    "cedrickwilsonjr": {
-      "name": "Cedrick Wilson Jr.",
-      "team": "DET",
+    "jalenstroman": {
+      "name": "Jalen Stroman",
+      "team": "SF",
+      "touchdowns": 0,
+      "gamesPlayed": 1
+    },
+    "landerbarton": {
+      "name": "Lander Barton",
+      "team": "LAC",
+      "touchdowns": 0,
+      "gamesPlayed": 1
+    },
+    "logantaylor": {
+      "name": "Logan Taylor",
+      "team": "LAC",
+      "touchdowns": 0,
+      "gamesPlayed": 1
+    },
+    "greyzabel": {
+      "name": "Grey Zabel",
+      "team": "SEA",
+      "touchdowns": 0,
+      "gamesPlayed": 1
+    },
+    "michaeldansby": {
+      "name": "Michael Dansby",
+      "team": "SEA",
+      "touchdowns": 0,
+      "gamesPlayed": 1
+    },
+    "maxenhook": {
+      "name": "Maxen Hook",
+      "team": "SEA",
+      "touchdowns": 0,
+      "gamesPlayed": 1
+    },
+    "haydenlarge": {
+      "name": "Hayden Large",
+      "team": "CHI",
+      "touchdowns": 0,
+      "gamesPlayed": 1
+    },
+    "marlensewell": {
+      "name": "Marlen Sewell",
+      "team": "CHI",
       "touchdowns": 0,
       "gamesPlayed": 1
     },
@@ -10708,51 +10750,9 @@
       "touchdowns": 0,
       "gamesPlayed": 1
     },
-    "jalenstroman": {
-      "name": "Jalen Stroman",
-      "team": "SF",
-      "touchdowns": 0,
-      "gamesPlayed": 1
-    },
-    "landerbarton": {
-      "name": "Lander Barton",
-      "team": "LAC",
-      "touchdowns": 0,
-      "gamesPlayed": 1
-    },
-    "logantaylor": {
-      "name": "Logan Taylor",
-      "team": "LAC",
-      "touchdowns": 0,
-      "gamesPlayed": 1
-    },
-    "greyzabel": {
-      "name": "Grey Zabel",
-      "team": "SEA",
-      "touchdowns": 0,
-      "gamesPlayed": 1
-    },
-    "michaeldansby": {
-      "name": "Michael Dansby",
-      "team": "SEA",
-      "touchdowns": 0,
-      "gamesPlayed": 1
-    },
-    "maxenhook": {
-      "name": "Maxen Hook",
-      "team": "SEA",
-      "touchdowns": 0,
-      "gamesPlayed": 1
-    },
-    "haydenlarge": {
-      "name": "Hayden Large",
-      "team": "CHI",
-      "touchdowns": 0,
-      "gamesPlayed": 1
-    },
-    "marlensewell": {
-      "name": "Marlen Sewell",
-      "team": "CHI",
+    "cedrickwilsonjr": {
+      "name": "Cedrick Wilson Jr.",
+      "team": "DET",
       "touchdowns": 0,
       "gamesPlayed": 1
     }
@@ -10810,8 +10810,8 @@
     },
     "DET": {
       "name": "Detroit Lions",
-      "playedGames": 13,
-      "gamesRemaining": 4
+      "playedGames": 14,
+      "gamesRemaining": 3
     },
     "GB": {
       "name": "Green Bay Packers",
@@ -10860,8 +10860,8 @@
     },
     "MIN": {
       "name": "Minnesota Vikings",
-      "playedGames": 13,
-      "gamesRemaining": 4
+      "playedGames": 14,
+      "gamesRemaining": 3
     },
     "NE": {
       "name": "New England Patriots",
