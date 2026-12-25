@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T22:41:52.966Z",
+  "updatedAt": "2026-12-25T05:37:39.763Z",
   "season": "2026",
   "statsPublished": true,
   "playersReturned": 1792,
@@ -2900,7 +2900,7 @@
       "name": "AJ Dillon",
       "team": "PHI",
       "touchdowns": 0,
-      "gamesPlayed": 5
+      "gamesPlayed": 6
     },
     "jonathonbrooks": {
       "name": "Jonathon Brooks",
@@ -3709,8 +3709,8 @@
     "cjstroud": {
       "name": "C.J. Stroud",
       "team": "HOU",
-      "touchdowns": 28,
-      "gamesPlayed": 14
+      "touchdowns": 30,
+      "gamesPlayed": 15
     },
     "davidmontgomery": {
       "name": "David Montgomery",
@@ -3722,13 +3722,13 @@
       "name": "Woody Marks",
       "team": "HOU",
       "touchdowns": 2,
-      "gamesPlayed": 13
+      "gamesPlayed": 14
     },
     "nicocollins": {
       "name": "Nico Collins",
       "team": "HOU",
       "touchdowns": 6,
-      "gamesPlayed": 12
+      "gamesPlayed": 13
     },
     "jaylinnoel": {
       "name": "Jaylin Noel",
@@ -3740,13 +3740,13 @@
       "name": "Dalton Schultz",
       "team": "HOU",
       "touchdowns": 2,
-      "gamesPlayed": 14
+      "gamesPlayed": 15
     },
     "xavierhutchinson": {
       "name": "Xavier Hutchinson",
       "team": "HOU",
       "touchdowns": 4,
-      "gamesPlayed": 14
+      "gamesPlayed": 15
     },
     "kayshonboutte": {
       "name": "Kayshon Boutte",
@@ -3763,8 +3763,8 @@
     "fostermoreau": {
       "name": "Foster Moreau",
       "team": "HOU",
-      "touchdowns": 3,
-      "gamesPlayed": 7
+      "touchdowns": 4,
+      "gamesPlayed": 8
     },
     "jaredwayne": {
       "name": "Jared Wayne",
@@ -3776,7 +3776,7 @@
       "name": "Cade Stover",
       "team": "HOU",
       "touchdowns": 0,
-      "gamesPlayed": 10
+      "gamesPlayed": 11
     },
     "azeezalshaair": {
       "name": "Azeez Al-Shaair",
@@ -3788,43 +3788,43 @@
       "name": "Reed Blankenship",
       "team": "HOU",
       "touchdowns": 0,
-      "gamesPlayed": 12
+      "gamesPlayed": 13
     },
     "calenbullock": {
       "name": "Calen Bullock",
       "team": "HOU",
       "touchdowns": 0,
-      "gamesPlayed": 13
+      "gamesPlayed": 14
     },
     "jalenpitre": {
       "name": "Jalen Pitre",
       "team": "HOU",
       "touchdowns": 0,
-      "gamesPlayed": 12
+      "gamesPlayed": 13
     },
     "derekstingleyjr": {
       "name": "Derek Stingley Jr.",
       "team": "HOU",
       "touchdowns": 0,
-      "gamesPlayed": 13
+      "gamesPlayed": 14
     },
     "kamarilassiter": {
       "name": "Kamari Lassiter",
       "team": "HOU",
       "touchdowns": 0,
-      "gamesPlayed": 14
+      "gamesPlayed": 15
     },
     "willandersonjr": {
       "name": "Will Anderson Jr.",
       "team": "HOU",
       "touchdowns": 0,
-      "gamesPlayed": 13
+      "gamesPlayed": 14
     },
     "sheldonrankins": {
       "name": "Sheldon Rankins",
       "team": "HOU",
       "touchdowns": 0,
-      "gamesPlayed": 12
+      "gamesPlayed": 13
     },
     "tommytogiai": {
       "name": "Tommy Togiai",
@@ -3842,25 +3842,25 @@
       "name": "Jake Hansen",
       "team": "HOU",
       "touchdowns": 0,
-      "gamesPlayed": 11
+      "gamesPlayed": 12
     },
     "jadeveonclowney": {
       "name": "Jadeveon Clowney",
       "team": "HOU",
       "touchdowns": 0,
-      "gamesPlayed": 10
+      "gamesPlayed": 11
     },
     "tremonsmith": {
       "name": "Tremon Smith",
       "team": "HOU",
       "touchdowns": 0,
-      "gamesPlayed": 13
+      "gamesPlayed": 14
     },
     "jaylinsmith": {
       "name": "Jaylin Smith",
       "team": "HOU",
       "touchdowns": 0,
-      "gamesPlayed": 6
+      "gamesPlayed": 7
     },
     "marioedwardsjr": {
       "name": "Mario Edwards Jr.",
@@ -3872,7 +3872,7 @@
       "name": "Ka'imi Fairbairn",
       "team": "HOU",
       "touchdowns": 0,
-      "gamesPlayed": 14
+      "gamesPlayed": 15
     },
     "georgeodum": {
       "name": "George Odum",
@@ -3890,25 +3890,25 @@
       "name": "Sabastian Harsh",
       "team": "HOU",
       "touchdowns": 0,
-      "gamesPlayed": 4
+      "gamesPlayed": 5
     },
     "wadewoodaz": {
       "name": "Wade Woodaz",
       "team": "HOU",
       "touchdowns": 0,
-      "gamesPlayed": 11
+      "gamesPlayed": 12
     },
     "daniellehunter": {
       "name": "Danielle Hunter",
       "team": "HOU",
       "touchdowns": 0,
-      "gamesPlayed": 10
+      "gamesPlayed": 11
     },
     "kaikroeger": {
       "name": "Kai Kroeger",
       "team": "HOU",
       "touchdowns": 0,
-      "gamesPlayed": 14
+      "gamesPlayed": 15
     },
     "malikwillis": {
       "name": "Malik Willis",
@@ -4915,14 +4915,14 @@
     "tankbigsby": {
       "name": "Tank Bigsby",
       "team": "PHI",
-      "touchdowns": 1,
-      "gamesPlayed": 6
+      "touchdowns": 2,
+      "gamesPlayed": 7
     },
     "dallasgoedert": {
       "name": "Dallas Goedert",
       "team": "PHI",
       "touchdowns": 2,
-      "gamesPlayed": 9
+      "gamesPlayed": 10
     },
     "dontayvionwicks": {
       "name": "Dontayvion Wicks",
@@ -4934,13 +4934,13 @@
       "name": "DeVonta Smith",
       "team": "PHI",
       "touchdowns": 6,
-      "gamesPlayed": 9
+      "gamesPlayed": 10
     },
     "makailemon": {
       "name": "Makai Lemon",
       "team": "PHI",
       "touchdowns": 2,
-      "gamesPlayed": 14
+      "gamesPlayed": 15
     },
     "zackbaun": {
       "name": "Zack Baun",
@@ -4952,13 +4952,13 @@
       "name": "Jihaad Campbell",
       "team": "PHI",
       "touchdowns": 0,
-      "gamesPlayed": 12
+      "gamesPlayed": 13
     },
     "cooperdejean": {
       "name": "Cooper DeJean",
       "team": "PHI",
       "touchdowns": 0,
-      "gamesPlayed": 14
+      "gamesPlayed": 15
     },
     "jordandavis": {
       "name": "Jordan Davis",
@@ -4970,7 +4970,7 @@
       "name": "Marcus Epps",
       "team": "PHI",
       "touchdowns": 0,
-      "gamesPlayed": 8
+      "gamesPlayed": 9
     },
     "dariuscooper": {
       "name": "Darius Cooper",
@@ -4982,7 +4982,7 @@
       "name": "Moro Ojomo",
       "team": "PHI",
       "touchdowns": 0,
-      "gamesPlayed": 13
+      "gamesPlayed": 14
     },
     "jalyxhunt": {
       "name": "Jalyx Hunt",
@@ -4994,43 +4994,43 @@
       "name": "Jalen Carter",
       "team": "PHI",
       "touchdowns": 2,
-      "gamesPlayed": 14
+      "gamesPlayed": 15
     },
     "jeremiahtrotterjr": {
       "name": "Jeremiah Trotter Jr.",
       "team": "PHI",
       "touchdowns": 0,
-      "gamesPlayed": 11
+      "gamesPlayed": 12
     },
     "quinyonmitchell": {
       "name": "Quinyon Mitchell",
       "team": "PHI",
       "touchdowns": 0,
-      "gamesPlayed": 14
+      "gamesPlayed": 15
     },
     "ajepenesa": {
       "name": "AJ Epenesa",
       "team": "PHI",
       "touchdowns": 0,
-      "gamesPlayed": 5
+      "gamesPlayed": 6
     },
     "nolansmithjr": {
       "name": "Nolan Smith Jr.",
       "team": "PHI",
       "touchdowns": 0,
-      "gamesPlayed": 13
+      "gamesPlayed": 14
     },
     "smaelmondonjr": {
       "name": "Smael Mondon Jr.",
       "team": "PHI",
       "touchdowns": 0,
-      "gamesPlayed": 10
+      "gamesPlayed": 11
     },
     "michaelcarterii": {
       "name": "Michael Carter II",
       "team": "PHI",
       "touchdowns": 0,
-      "gamesPlayed": 8
+      "gamesPlayed": 9
     },
     "riqwoolen": {
       "name": "Riq Woolen",
@@ -5042,31 +5042,31 @@
       "name": "Arnold Ebiketie",
       "team": "PHI",
       "touchdowns": 0,
-      "gamesPlayed": 11
+      "gamesPlayed": 12
     },
     "andrewmukuba": {
       "name": "Andrew Mukuba",
       "team": "PHI",
       "touchdowns": 0,
-      "gamesPlayed": 14
+      "gamesPlayed": 15
     },
     "britaincovey": {
       "name": "Britain Covey",
       "team": "PHI",
       "touchdowns": 0,
-      "gamesPlayed": 12
+      "gamesPlayed": 13
     },
     "jakeelliott": {
       "name": "Jake Elliott",
       "team": "PHI",
       "touchdowns": 0,
-      "gamesPlayed": 13
+      "gamesPlayed": 14
     },
     "bradenmann": {
       "name": "Braden Mann",
       "team": "PHI",
       "touchdowns": 0,
-      "gamesPlayed": 14
+      "gamesPlayed": 15
     },
     "jacobybrissett": {
       "name": "Jacoby Brissett",
@@ -5107,8 +5107,8 @@
     "marvinharrisonjr": {
       "name": "Marvin Harrison Jr.",
       "team": "HOU",
-      "touchdowns": 4,
-      "gamesPlayed": 11
+      "touchdowns": 5,
+      "gamesPlayed": 12
     },
     "willjohnson": {
       "name": "Will Johnson",
@@ -5444,7 +5444,7 @@
       "name": "Emari Demercado",
       "team": "HOU",
       "touchdowns": 0,
-      "gamesPlayed": 6
+      "gamesPlayed": 7
     },
     "ceedeelamb": {
       "name": "CeeDee Lamb",
@@ -6242,7 +6242,7 @@
       "name": "Nikko Remigio",
       "team": "HOU",
       "touchdowns": 0,
-      "gamesPlayed": 13
+      "gamesPlayed": 14
     },
     "harrisonbutker": {
       "name": "Harrison Butker",
@@ -6794,7 +6794,7 @@
       "name": "Logan Hall",
       "team": "HOU",
       "touchdowns": 0,
-      "gamesPlayed": 10
+      "gamesPlayed": 11
     },
     "aidenfisher": {
       "name": "Aiden Fisher",
@@ -7670,7 +7670,7 @@
       "name": "Naquan Jones",
       "team": "HOU",
       "touchdowns": 0,
-      "gamesPlayed": 8
+      "gamesPlayed": 9
     },
     "taifelton": {
       "name": "Tai Felton",
@@ -7868,7 +7868,7 @@
       "name": "Ty Robinson",
       "team": "PHI",
       "touchdowns": 0,
-      "gamesPlayed": 7
+      "gamesPlayed": 8
     },
     "jonathangreenard": {
       "name": "Jonathan Greenard",
@@ -7886,7 +7886,7 @@
       "name": "Kelee Ringo",
       "team": "PHI",
       "touchdowns": 0,
-      "gamesPlayed": 8
+      "gamesPlayed": 9
     },
     "casekeenum": {
       "name": "Case Keenum",
@@ -8066,7 +8066,7 @@
       "name": "Mac McWilliams",
       "team": "PHI",
       "touchdowns": 0,
-      "gamesPlayed": 2
+      "gamesPlayed": 3
     },
     "markredman": {
       "name": "Mark Redman",
@@ -8138,7 +8138,7 @@
       "name": "Brevin Jordan",
       "team": "HOU",
       "touchdowns": 0,
-      "gamesPlayed": 6
+      "gamesPlayed": 7
     },
     "kennethmurrayjr": {
       "name": "Kenneth Murray Jr.",
@@ -8336,7 +8336,7 @@
       "name": "Kenny Moore II",
       "team": "PHI",
       "touchdowns": 1,
-      "gamesPlayed": 8
+      "gamesPlayed": 9
     },
     "roberthainsey": {
       "name": "Robert Hainsey",
@@ -8384,7 +8384,7 @@
       "name": "Kayden McDonald",
       "team": "HOU",
       "touchdowns": 0,
-      "gamesPlayed": 10
+      "gamesPlayed": 11
     },
     "brycehall": {
       "name": "Bryce Hall",
@@ -8882,19 +8882,19 @@
       "name": "Tanner McKee",
       "team": "PHI",
       "touchdowns": 2,
-      "gamesPlayed": 5
+      "gamesPlayed": 6
     },
     "elijahmoore": {
       "name": "Elijah Moore",
       "team": "PHI",
       "touchdowns": 0,
-      "gamesPlayed": 6
+      "gamesPlayed": 7
     },
     "carsonsteele": {
       "name": "Carson Steele",
       "team": "PHI",
       "touchdowns": 0,
-      "gamesPlayed": 1
+      "gamesPlayed": 2
     },
     "jakemajors": {
       "name": "Jake Majors",
@@ -8906,13 +8906,13 @@
       "name": "Cole Wisniewski",
       "team": "PHI",
       "touchdowns": 0,
-      "gamesPlayed": 5
+      "gamesPlayed": 6
     },
     "keyshawnjamesnewby": {
       "name": "Keyshawn James-Newby",
       "team": "PHI",
       "touchdowns": 0,
-      "gamesPlayed": 3
+      "gamesPlayed": 4
     },
     "brandonsmith": {
       "name": "Brandon Smith",
@@ -9212,7 +9212,7 @@
       "name": "Eli Stowers",
       "team": "PHI",
       "touchdowns": 0,
-      "gamesPlayed": 6
+      "gamesPlayed": 7
     },
     "marcowilson": {
       "name": "Marco Wilson",
@@ -9794,13 +9794,13 @@
       "name": "Chad Muma",
       "team": "HOU",
       "touchdowns": 0,
-      "gamesPlayed": 2
+      "gamesPlayed": 3
     },
     "austinbrinkman": {
       "name": "Austin Brinkman",
       "team": "HOU",
       "touchdowns": 0,
-      "gamesPlayed": 2
+      "gamesPlayed": 3
     },
     "zairemitchellpaden": {
       "name": "Zaire Mitchell-Paden",
@@ -10046,7 +10046,7 @@
       "name": "Gabe Hall",
       "team": "PHI",
       "touchdowns": 0,
-      "gamesPlayed": 3
+      "gamesPlayed": 4
     },
     "anferneeorji": {
       "name": "Anfernee Orji",
@@ -10148,7 +10148,7 @@
       "name": "Mason Reiger",
       "team": "PHI",
       "touchdowns": 0,
-      "gamesPlayed": 4
+      "gamesPlayed": 5
     },
     "jacobywindmon": {
       "name": "Jacoby Windmon",
@@ -10820,8 +10820,8 @@
     },
     "HOU": {
       "name": "Houston Texans",
-      "playedGames": 14,
-      "gamesRemaining": 3
+      "playedGames": 15,
+      "gamesRemaining": 2
     },
     "IND": {
       "name": "Indianapolis Colts",
@@ -10885,8 +10885,8 @@
     },
     "PHI": {
       "name": "Philadelphia Eagles",
-      "playedGames": 14,
-      "gamesRemaining": 3
+      "playedGames": 15,
+      "gamesRemaining": 2
     },
     "PIT": {
       "name": "Pittsburgh Steelers",
