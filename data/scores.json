@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-26T12:47:32.954Z",
+  "updatedAt": "2026-12-26T21:37:52.195Z",
   "season": "2026",
   "statsPublished": true,
-  "playersReturned": 1798,
+  "playersReturned": 1799,
   "players": {
     "drakemaye": {
       "name": "Drake Maye",
@@ -944,7 +944,7 @@
       "name": "Joe Burrow",
       "team": "CIN",
       "touchdowns": 37,
-      "gamesPlayed": 14
+      "gamesPlayed": 15
     },
     "chasebrown": {
       "name": "Chase Brown",
@@ -956,7 +956,7 @@
       "name": "Samaje Perine",
       "team": "CIN",
       "touchdowns": 4,
-      "gamesPlayed": 14
+      "gamesPlayed": 15
     },
     "dohntemeyers": {
       "name": "Dohnte Meyers",
@@ -1118,7 +1118,7 @@
       "name": "Tahj Brooks",
       "team": "CIN",
       "touchdowns": 0,
-      "gamesPlayed": 12
+      "gamesPlayed": 13
     },
     "ryanrehkow": {
       "name": "Ryan Rehkow",
@@ -2168,13 +2168,13 @@
       "name": "A.J. Haulcy",
       "team": "IND",
       "touchdowns": 0,
-      "gamesPlayed": 13
+      "gamesPlayed": 14
     },
     "bryceboettcher": {
       "name": "Bryce Boettcher",
       "team": "IND",
       "touchdowns": 0,
-      "gamesPlayed": 12
+      "gamesPlayed": 13
     },
     "justinwalley": {
       "name": "Justin Walley",
@@ -2216,7 +2216,7 @@
       "name": "Tim Smith",
       "team": "IND",
       "touchdowns": 0,
-      "gamesPlayed": 8
+      "gamesPlayed": 9
     },
     "jonathanowens": {
       "name": "Jonathan Owens",
@@ -2234,7 +2234,7 @@
       "name": "Jaylahn Tuimoloau",
       "team": "IND",
       "touchdowns": 0,
-      "gamesPlayed": 13
+      "gamesPlayed": 14
     },
     "kennethharris": {
       "name": "Kenneth Harris",
@@ -7148,7 +7148,7 @@
       "name": "Hunter Wohler",
       "team": "IND",
       "touchdowns": 0,
-      "gamesPlayed": 11
+      "gamesPlayed": 12
     },
     "jayloncarlies": {
       "name": "Jaylon Carlies",
@@ -7160,7 +7160,7 @@
       "name": "Cam Taylor-Britt",
       "team": "IND",
       "touchdowns": 0,
-      "gamesPlayed": 8
+      "gamesPlayed": 9
     },
     "kapenagushiken": {
       "name": "Kapena Gushiken",
@@ -9302,7 +9302,7 @@
       "name": "Jack Endries",
       "team": "CIN",
       "touchdowns": 1,
-      "gamesPlayed": 8
+      "gamesPlayed": 9
     },
     "gardnerminshewii": {
       "name": "Gardner Minshew II",
@@ -10658,7 +10658,7 @@
       "name": "West Weeks",
       "team": "IND",
       "touchdowns": 0,
-      "gamesPlayed": 1
+      "gamesPlayed": 2
     },
     "michealclemons": {
       "name": "Micheal Clemons",
@@ -10753,6 +10753,12 @@
     "cedrickwilsonjr": {
       "name": "Cedrick Wilson Jr.",
       "team": "DET",
+      "touchdowns": 0,
+      "gamesPlayed": 1
+    },
+    "camgrandy": {
+      "name": "Cam Grandy",
+      "team": "CIN",
       "touchdowns": 0,
       "gamesPlayed": 1
     },
