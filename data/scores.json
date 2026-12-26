@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-25T22:41:41.726Z",
+  "updatedAt": "2026-12-26T05:32:23.216Z",
   "season": "2026",
   "statsPublished": true,
-  "playersReturned": 1795,
+  "playersReturned": 1798,
   "players": {
     "drakemaye": {
       "name": "Drake Maye",
@@ -193,8 +193,8 @@
     "samdarnold": {
       "name": "Sam Darnold",
       "team": "SEA",
-      "touchdowns": 19,
-      "gamesPlayed": 11
+      "touchdowns": 20,
+      "gamesPlayed": 12
     },
     "jadarianprice": {
       "name": "Jadarian Price",
@@ -212,49 +212,49 @@
       "name": "Emanuel Wilson",
       "team": "SEA",
       "touchdowns": 4,
-      "gamesPlayed": 10
+      "gamesPlayed": 11
     },
     "jaxonsmithnjigba": {
       "name": "Jaxon Smith-Njigba",
       "team": "SEA",
-      "touchdowns": 15,
-      "gamesPlayed": 14
+      "touchdowns": 16,
+      "gamesPlayed": 15
     },
     "cooperkupp": {
       "name": "Cooper Kupp",
       "team": "SEA",
       "touchdowns": 6,
-      "gamesPlayed": 14
+      "gamesPlayed": 15
     },
     "bradyrussell": {
       "name": "Brady Russell",
       "team": "SEA",
       "touchdowns": 0,
-      "gamesPlayed": 9
+      "gamesPlayed": 10
     },
     "ajbarner": {
       "name": "AJ Barner",
       "team": "SEA",
-      "touchdowns": 5,
-      "gamesPlayed": 14
+      "touchdowns": 6,
+      "gamesPlayed": 15
     },
     "rashidshaheed": {
       "name": "Rashid Shaheed",
       "team": "SEA",
       "touchdowns": 1,
-      "gamesPlayed": 12
+      "gamesPlayed": 13
     },
     "ernestjonesiv": {
       "name": "Ernest Jones IV",
       "team": "SEA",
       "touchdowns": 0,
-      "gamesPlayed": 14
+      "gamesPlayed": 15
     },
     "drakethomas": {
       "name": "Drake Thomas",
       "team": "SEA",
       "touchdowns": 0,
-      "gamesPlayed": 12
+      "gamesPlayed": 13
     },
     "joshjobe": {
       "name": "Josh Jobe",
@@ -266,43 +266,43 @@
       "name": "Nehemiah Pritchett",
       "team": "SEA",
       "touchdowns": 0,
-      "gamesPlayed": 10
+      "gamesPlayed": 11
     },
     "julianlove": {
       "name": "Julian Love",
       "team": "SEA",
       "touchdowns": 0,
-      "gamesPlayed": 13
+      "gamesPlayed": 14
     },
     "uchennanwosu": {
       "name": "Uchenna Nwosu",
       "team": "SEA",
       "touchdowns": 0,
-      "gamesPlayed": 11
+      "gamesPlayed": 12
     },
     "devonwitherspoon": {
       "name": "Devon Witherspoon",
       "team": "SEA",
       "touchdowns": 0,
-      "gamesPlayed": 14
+      "gamesPlayed": 15
     },
     "leonardwilliams": {
       "name": "Leonard Williams",
       "team": "SEA",
       "touchdowns": 0,
-      "gamesPlayed": 12
+      "gamesPlayed": 13
     },
     "rodneythomasii": {
       "name": "Rodney Thomas II",
       "team": "SEA",
       "touchdowns": 0,
-      "gamesPlayed": 8
+      "gamesPlayed": 9
     },
     "demarcuslawrence": {
       "name": "DeMarcus Lawrence",
       "team": "SEA",
       "touchdowns": 0,
-      "gamesPlayed": 13
+      "gamesPlayed": 14
     },
     "ryliemills": {
       "name": "Rylie Mills",
@@ -314,13 +314,13 @@
       "name": "Byron Murphy II",
       "team": "SEA",
       "touchdowns": 0,
-      "gamesPlayed": 14
+      "gamesPlayed": 15
     },
     "derickhall": {
       "name": "Derick Hall",
       "team": "SEA",
       "touchdowns": 0,
-      "gamesPlayed": 13
+      "gamesPlayed": 14
     },
     "chazzsurratt": {
       "name": "Chazz Surratt",
@@ -332,7 +332,7 @@
       "name": "Jarran Reed",
       "team": "SEA",
       "touchdowns": 0,
-      "gamesPlayed": 10
+      "gamesPlayed": 11
     },
     "montoriefosterjr": {
       "name": "Montorie Foster Jr.",
@@ -344,25 +344,25 @@
       "name": "Patrick O'Connell",
       "team": "SEA",
       "touchdowns": 0,
-      "gamesPlayed": 8
+      "gamesPlayed": 9
     },
     "connorotoole": {
       "name": "Connor O'Toole",
       "team": "SEA",
       "touchdowns": 0,
-      "gamesPlayed": 9
+      "gamesPlayed": 10
     },
     "jasonmyers": {
       "name": "Jason Myers",
       "team": "SEA",
       "touchdowns": 0,
-      "gamesPlayed": 14
+      "gamesPlayed": 15
     },
     "michaeldickson": {
       "name": "Michael Dickson",
       "team": "SEA",
       "touchdowns": 0,
-      "gamesPlayed": 14
+      "gamesPlayed": 15
     },
     "brockpurdy": {
       "name": "Brock Purdy",
@@ -566,7 +566,7 @@
       "name": "Matthew Stafford",
       "team": "LAR",
       "touchdowns": 22,
-      "gamesPlayed": 14
+      "gamesPlayed": 15
     },
     "stetsonbennettiv": {
       "name": "Stetson Bennett IV",
@@ -577,20 +577,20 @@
     "blakecorum": {
       "name": "Blake Corum",
       "team": "LAR",
-      "touchdowns": 8,
-      "gamesPlayed": 14
+      "touchdowns": 9,
+      "gamesPlayed": 15
     },
     "kyrenwilliams": {
       "name": "Kyren Williams",
       "team": "LAR",
       "touchdowns": 9,
-      "gamesPlayed": 14
+      "gamesPlayed": 15
     },
     "ronnierivers": {
       "name": "Ronnie Rivers",
       "team": "LAR",
       "touchdowns": 0,
-      "gamesPlayed": 6
+      "gamesPlayed": 7
     },
     "pukanacua": {
       "name": "Puka Nacua",
@@ -614,7 +614,7 @@
       "name": "Tyler Higbee",
       "team": "LAR",
       "touchdowns": 2,
-      "gamesPlayed": 13
+      "gamesPlayed": 14
     },
     "jordanwhittington": {
       "name": "Jordan Whittington",
@@ -626,7 +626,7 @@
       "name": "Colby Parkinson",
       "team": "LAR",
       "touchdowns": 1,
-      "gamesPlayed": 12
+      "gamesPlayed": 13
     },
     "terranceferguson": {
       "name": "Terrance Ferguson",
@@ -638,61 +638,61 @@
       "name": "Konata Mumpfield",
       "team": "LAR",
       "touchdowns": 2,
-      "gamesPlayed": 13
+      "gamesPlayed": 14
     },
     "quentinlake": {
       "name": "Quentin Lake",
       "team": "LAR",
       "touchdowns": 0,
-      "gamesPlayed": 14
+      "gamesPlayed": 15
     },
     "kamrenkinchens": {
       "name": "Kamren Kinchens",
       "team": "LAR",
       "touchdowns": 0,
-      "gamesPlayed": 12
+      "gamesPlayed": 13
     },
     "natelandman": {
       "name": "Nate Landman",
       "team": "LAR",
       "touchdowns": 0,
-      "gamesPlayed": 13
+      "gamesPlayed": 14
     },
     "kobieturner": {
       "name": "Kobie Turner",
       "team": "LAR",
       "touchdowns": 0,
-      "gamesPlayed": 9
+      "gamesPlayed": 10
     },
     "tylerdavis": {
       "name": "Tyler Davis",
       "team": "LAR",
       "touchdowns": 0,
-      "gamesPlayed": 12
+      "gamesPlayed": 13
     },
     "jaylenmccollough": {
       "name": "Jaylen McCollough",
       "team": "LAR",
       "touchdowns": 0,
-      "gamesPlayed": 11
+      "gamesPlayed": 12
     },
     "shaundolac": {
       "name": "Shaun Dolac",
       "team": "LAR",
       "touchdowns": 0,
-      "gamesPlayed": 9
+      "gamesPlayed": 10
     },
     "josaiahstewart": {
       "name": "Josaiah Stewart",
       "team": "LAR",
       "touchdowns": 0,
-      "gamesPlayed": 13
+      "gamesPlayed": 14
     },
     "trentmcduffie": {
       "name": "Trent McDuffie",
       "team": "LAR",
       "touchdowns": 0,
-      "gamesPlayed": 11
+      "gamesPlayed": 12
     },
     "jaylenwatson": {
       "name": "Jaylen Watson",
@@ -704,13 +704,13 @@
       "name": "Kam Curl",
       "team": "LAR",
       "touchdowns": 0,
-      "gamesPlayed": 14
+      "gamesPlayed": 15
     },
     "bradenfiske": {
       "name": "Braden Fiske",
       "team": "LAR",
       "touchdowns": 0,
-      "gamesPlayed": 14
+      "gamesPlayed": 15
     },
     "omarspeights": {
       "name": "Omar Speights",
@@ -728,19 +728,19 @@
       "name": "Ty Hamilton",
       "team": "LAR",
       "touchdowns": 0,
-      "gamesPlayed": 8
+      "gamesPlayed": 9
     },
     "byronyoung": {
       "name": "Byron Young",
       "team": "LAR",
       "touchdowns": 0,
-      "gamesPlayed": 25
+      "gamesPlayed": 26
     },
     "xaviersmith": {
       "name": "Xavier Smith",
       "team": "LAR",
       "touchdowns": 2,
-      "gamesPlayed": 8
+      "gamesPlayed": 9
     },
     "harrisonmevis": {
       "name": "Harrison Mevis",
@@ -3487,7 +3487,7 @@
     "joshallen": {
       "name": "Josh Allen",
       "team": "BUF",
-      "touchdowns": 36,
+      "touchdowns": 39,
       "gamesPlayed": 15
     },
     "jamescookiii": {
@@ -3511,19 +3511,19 @@
     "daltonkincaid": {
       "name": "Dalton Kincaid",
       "team": "BUF",
-      "touchdowns": 3,
+      "touchdowns": 4,
       "gamesPlayed": 14
     },
     "djmoore": {
       "name": "DJ Moore",
       "team": "BUF",
-      "touchdowns": 7,
-      "gamesPlayed": 12
+      "touchdowns": 8,
+      "gamesPlayed": 13
     },
     "khalilshakir": {
       "name": "Khalil Shakir",
       "team": "BUF",
-      "touchdowns": 4,
+      "touchdowns": 5,
       "gamesPlayed": 15
     },
     "joshuapalmer": {
@@ -3596,7 +3596,7 @@
       "name": "Michael Hoecht",
       "team": "BUF",
       "touchdowns": 0,
-      "gamesPlayed": 13
+      "gamesPlayed": 14
     },
     "gregrousseau": {
       "name": "Greg Rousseau",
@@ -3638,7 +3638,7 @@
       "name": "DeWayne Carter",
       "team": "BUF",
       "touchdowns": 0,
-      "gamesPlayed": 13
+      "gamesPlayed": 14
     },
     "kelekilatu": {
       "name": "Keleki Latu",
@@ -5827,7 +5827,7 @@
     "bonix": {
       "name": "Bo Nix",
       "team": "DEN",
-      "touchdowns": 21,
+      "touchdowns": 22,
       "gamesPlayed": 15
     },
     "jkdobbins": {
@@ -5846,7 +5846,7 @@
       "name": "Troy Franklin",
       "team": "DEN",
       "touchdowns": 1,
-      "gamesPlayed": 13
+      "gamesPlayed": 14
     },
     "evanengram": {
       "name": "Evan Engram",
@@ -5857,7 +5857,7 @@
     "patbryant": {
       "name": "Pat Bryant",
       "team": "DEN",
-      "touchdowns": 6,
+      "touchdowns": 7,
       "gamesPlayed": 11
     },
     "courtlandsutton": {
@@ -5870,7 +5870,7 @@
       "name": "Adam Trautman",
       "team": "DEN",
       "touchdowns": 1,
-      "gamesPlayed": 10
+      "gamesPlayed": 11
     },
     "jaylenwaddle": {
       "name": "Jaylen Waddle",
@@ -5912,7 +5912,7 @@
       "name": "Brandon Jones",
       "team": "DEN",
       "touchdowns": 0,
-      "gamesPlayed": 12
+      "gamesPlayed": 13
     },
     "jahdaebarron": {
       "name": "Jahdae Barron",
@@ -5978,7 +5978,7 @@
       "name": "Mitchell Fraboni",
       "team": "DEN",
       "touchdowns": 0,
-      "gamesPlayed": 1
+      "gamesPlayed": 2
     },
     "djjones": {
       "name": "D.J. Jones",
@@ -5996,13 +5996,13 @@
       "name": "Tycen Anderson",
       "team": "DEN",
       "touchdowns": 0,
-      "gamesPlayed": 4
+      "gamesPlayed": 5
     },
     "jlskinner": {
       "name": "JL Skinner",
       "team": "DEN",
       "touchdowns": 0,
-      "gamesPlayed": 12
+      "gamesPlayed": 13
     },
     "jonahelliss": {
       "name": "Jonah Elliss",
@@ -6014,7 +6014,7 @@
       "name": "Karene Reid",
       "team": "DEN",
       "touchdowns": 0,
-      "gamesPlayed": 10
+      "gamesPlayed": 11
     },
     "jonahcoleman": {
       "name": "Jonah Coleman",
@@ -6854,7 +6854,7 @@
       "name": "Kris Abrams-Draine",
       "team": "DEN",
       "touchdowns": 0,
-      "gamesPlayed": 9
+      "gamesPlayed": 10
     },
     "darekeyoung": {
       "name": "Dareke Young",
@@ -7010,7 +7010,7 @@
       "name": "Nick Emmanwori",
       "team": "SEA",
       "touchdowns": 0,
-      "gamesPlayed": 13
+      "gamesPlayed": 14
     },
     "averysmith": {
       "name": "Avery Smith",
@@ -7244,7 +7244,7 @@
       "name": "Tutu Atwell",
       "team": "LAR",
       "touchdowns": 0,
-      "gamesPlayed": 9
+      "gamesPlayed": 10
     },
     "poonaford": {
       "name": "Poona Ford",
@@ -7256,25 +7256,25 @@
       "name": "Josh Wallace",
       "team": "LAR",
       "touchdowns": 0,
-      "gamesPlayed": 11
+      "gamesPlayed": 12
     },
     "aarondonald": {
       "name": "Aaron Donald",
       "team": "LAR",
       "touchdowns": 0,
-      "gamesPlayed": 12
+      "gamesPlayed": 13
     },
     "wesleybailey": {
       "name": "Wesley Bailey",
       "team": "LAR",
       "touchdowns": 0,
-      "gamesPlayed": 10
+      "gamesPlayed": 11
     },
     "emmanuelforbesjr": {
       "name": "Emmanuel Forbes Jr.",
       "team": "LAR",
       "touchdowns": 0,
-      "gamesPlayed": 12
+      "gamesPlayed": 13
     },
     "michaelpenixjr": {
       "name": "Michael Penix Jr.",
@@ -7826,7 +7826,7 @@
       "name": "Grant Stuard",
       "team": "LAR",
       "touchdowns": 0,
-      "gamesPlayed": 5
+      "gamesPlayed": 6
     },
     "tanneringle": {
       "name": "Tanner Ingle",
@@ -8210,7 +8210,7 @@
       "name": "Jordan Jackson",
       "team": "DEN",
       "touchdowns": 0,
-      "gamesPlayed": 5
+      "gamesPlayed": 6
     },
     "brandincooks": {
       "name": "Brandin Cooks",
@@ -8246,13 +8246,13 @@
       "name": "Mike Morris",
       "team": "SEA",
       "touchdowns": 0,
-      "gamesPlayed": 10
+      "gamesPlayed": 11
     },
     "dantefowlerjr": {
       "name": "Dante Fowler Jr.",
       "team": "SEA",
       "touchdowns": 0,
-      "gamesPlayed": 8
+      "gamesPlayed": 9
     },
     "amenogbongbemiga": {
       "name": "Amen Ogbongbemiga",
@@ -8654,13 +8654,13 @@
       "name": "Ty Okada",
       "team": "SEA",
       "touchdowns": 0,
-      "gamesPlayed": 9
+      "gamesPlayed": 10
     },
     "velusjonesjr": {
       "name": "Velus Jones Jr.",
       "team": "SEA",
       "touchdowns": 0,
-      "gamesPlayed": 6
+      "gamesPlayed": 7
     },
     "charlescross": {
       "name": "Charles Cross",
@@ -9188,7 +9188,7 @@
       "name": "Brandon McManus",
       "team": "LAR",
       "touchdowns": 0,
-      "gamesPlayed": 8
+      "gamesPlayed": 9
     },
     "timkeenaniii": {
       "name": "Tim Keenan III",
@@ -9620,7 +9620,7 @@
       "name": "Myles Garrett",
       "team": "LAR",
       "touchdowns": 0,
-      "gamesPlayed": 4
+      "gamesPlayed": 5
     },
     "warrenmcclendonjr": {
       "name": "Warren McClendon Jr.",
@@ -9878,7 +9878,7 @@
       "name": "CJ Daniels",
       "team": "LAR",
       "touchdowns": 0,
-      "gamesPlayed": 4
+      "gamesPlayed": 5
     },
     "brennanpresley": {
       "name": "Brennan Presley",
@@ -10340,7 +10340,7 @@
       "name": "Max Klare",
       "team": "LAR",
       "touchdowns": 1,
-      "gamesPlayed": 3
+      "gamesPlayed": 4
     },
     "jawaantaylor": {
       "name": "Jawaan Taylor",
@@ -10562,7 +10562,7 @@
       "name": "Bryce Baringer",
       "team": "LAR",
       "touchdowns": 0,
-      "gamesPlayed": 1
+      "gamesPlayed": 2
     },
     "mckinnleyjackson": {
       "name": "McKinnley Jackson",
@@ -10748,17 +10748,11 @@
       "name": "Cam Lampkin",
       "team": "LAR",
       "touchdowns": 0,
-      "gamesPlayed": 1
+      "gamesPlayed": 2
     },
     "cedrickwilsonjr": {
       "name": "Cedrick Wilson Jr.",
       "team": "DET",
-      "touchdowns": 0,
-      "gamesPlayed": 1
-    },
-    "phidarianmathis": {
-      "name": "Phidarian Mathis",
-      "team": "BUF",
       "touchdowns": 0,
       "gamesPlayed": 1
     },
@@ -10771,6 +10765,30 @@
     "loganjones": {
       "name": "Logan Jones",
       "team": "CHI",
+      "touchdowns": 0,
+      "gamesPlayed": 1
+    },
+    "phidarianmathis": {
+      "name": "Phidarian Mathis",
+      "team": "BUF",
+      "touchdowns": 0,
+      "gamesPlayed": 1
+    },
+    "diondawkins": {
+      "name": "Dion Dawkins",
+      "team": "BUF",
+      "touchdowns": 0,
+      "gamesPlayed": 1
+    },
+    "redmurdock": {
+      "name": "Red Murdock",
+      "team": "DEN",
+      "touchdowns": 0,
+      "gamesPlayed": 1
+    },
+    "joemixon": {
+      "name": "Joe Mixon",
+      "team": "SEA",
       "touchdowns": 0,
       "gamesPlayed": 1
     }
@@ -10793,8 +10811,8 @@
     },
     "BUF": {
       "name": "Buffalo Bills",
-      "playedGames": 14,
-      "gamesRemaining": 3
+      "playedGames": 15,
+      "gamesRemaining": 2
     },
     "CAR": {
       "name": "Carolina Panthers",
@@ -10823,8 +10841,8 @@
     },
     "DEN": {
       "name": "Denver Broncos",
-      "playedGames": 14,
-      "gamesRemaining": 3
+      "playedGames": 15,
+      "gamesRemaining": 2
     },
     "DET": {
       "name": "Detroit Lions",
@@ -10863,8 +10881,8 @@
     },
     "LAR": {
       "name": "Los Angeles Rams",
-      "playedGames": 14,
-      "gamesRemaining": 3
+      "playedGames": 15,
+      "gamesRemaining": 2
     },
     "LV": {
       "name": "Las Vegas Raiders",
@@ -10913,8 +10931,8 @@
     },
     "SEA": {
       "name": "Seattle Seahawks",
-      "playedGames": 14,
-      "gamesRemaining": 3
+      "playedGames": 15,
+      "gamesRemaining": 2
     },
     "SF": {
       "name": "San Francisco 49ers",
@@ -10938,6 +10956,30 @@
     }
   },
   "recentTouchdowns": [
+    {
+      "player": "Blake Corum",
+      "team": "LAR",
+      "delta": 1,
+      "touchdownsAfter": 9,
+      "opponent": "Seattle Seahawks",
+      "isHome": false,
+      "gameDate": "2026-12-26T01:15Z",
+      "quarter": 1,
+      "clock": "8:02",
+      "detectedAt": "2026-12-26T05:32:23.215Z"
+    },
+    {
+      "player": "Dalton Kincaid",
+      "team": "BUF",
+      "delta": 1,
+      "touchdownsAfter": 4,
+      "opponent": "Denver Broncos",
+      "isHome": false,
+      "gameDate": "2026-12-25T21:30Z",
+      "quarter": 2,
+      "clock": "3:19",
+      "detectedAt": "2026-12-26T05:32:23.216Z"
+    },
     {
       "player": "Blake Corum",
       "team": "LAR",
@@ -11056,30 +11098,6 @@
       "gameDate": "2026-12-13T18:00Z",
       "quarter": 2,
       "clock": "13:35",
-      "detectedAt": "2026-12-14T02:56:41.327Z"
-    },
-    {
-      "player": "Kalif Raymond",
-      "team": "CHI",
-      "delta": 1,
-      "touchdownsAfter": 2,
-      "opponent": "Miami Dolphins",
-      "isHome": false,
-      "gameDate": "2026-12-13T18:00Z",
-      "quarter": 1,
-      "clock": "4:36",
-      "detectedAt": "2026-12-14T02:56:41.327Z"
-    },
-    {
-      "player": "Tommy Tremble",
-      "team": "CAR",
-      "delta": 2,
-      "touchdownsAfter": 5,
-      "opponent": "New Orleans Saints",
-      "isHome": true,
-      "gameDate": "2026-12-13T18:00Z",
-      "quarter": 2,
-      "clock": "7:38",
       "detectedAt": "2026-12-14T02:56:41.327Z"
     }
   ]
