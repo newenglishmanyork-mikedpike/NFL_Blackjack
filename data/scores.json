@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-28T01:49:40.805Z",
+  "updatedAt": "2026-12-28T04:24:00.113Z",
   "season": "2026",
   "statsPublished": true,
-  "playersReturned": 1814,
+  "playersReturned": 1816,
   "players": {
     "drakemaye": {
       "name": "Drake Maye",
@@ -1238,7 +1238,7 @@
       "name": "Davon Godchaux",
       "team": "JAX",
       "touchdowns": 0,
-      "gamesPlayed": 13
+      "gamesPlayed": 14
     },
     "isaiahstalbird": {
       "name": "Isaiah Stalbird",
@@ -2336,7 +2336,7 @@
       "name": "Jessie Bates III",
       "team": "JAX",
       "touchdowns": 1,
-      "gamesPlayed": 14
+      "gamesPlayed": 15
     },
     "ajterrelljr": {
       "name": "A.J. Terrell Jr.",
@@ -3283,7 +3283,7 @@
     "trevorlawrence": {
       "name": "Trevor Lawrence",
       "team": "JAX",
-      "touchdowns": 25,
+      "touchdowns": 27,
       "gamesPlayed": 14
     },
     "bhayshultuten": {
@@ -3295,14 +3295,14 @@
     "ameerabdullah": {
       "name": "Ameer Abdullah",
       "team": "JAX",
-      "touchdowns": 0,
-      "gamesPlayed": 12
+      "touchdowns": 1,
+      "gamesPlayed": 13
     },
     "chrisrodriguezjr": {
       "name": "Chris Rodriguez Jr.",
       "team": "JAX",
       "touchdowns": 7,
-      "gamesPlayed": 13
+      "gamesPlayed": 14
     },
     "travishunter": {
       "name": "Travis Hunter",
@@ -3313,7 +3313,7 @@
     "jakobimeyers": {
       "name": "Jakobi Meyers",
       "team": "JAX",
-      "touchdowns": 3,
+      "touchdowns": 4,
       "gamesPlayed": 15
     },
     "nickmullens": {
@@ -3326,7 +3326,7 @@
       "name": "Parker Washington",
       "team": "JAX",
       "touchdowns": 6,
-      "gamesPlayed": 11
+      "gamesPlayed": 12
     },
     "brianthomasjr": {
       "name": "Brian Thomas Jr.",
@@ -3350,7 +3350,7 @@
       "name": "Nate Boerkircher",
       "team": "JAX",
       "touchdowns": 2,
-      "gamesPlayed": 12
+      "gamesPlayed": 13
     },
     "quintinmorris": {
       "name": "Quintin Morris",
@@ -3362,7 +3362,7 @@
       "name": "Josh Hines-Allen",
       "team": "JAX",
       "touchdowns": 0,
-      "gamesPlayed": 14
+      "gamesPlayed": 15
     },
     "ventrellmiller": {
       "name": "Ventrell Miller",
@@ -3374,7 +3374,7 @@
       "name": "Caleb Ransaw",
       "team": "JAX",
       "touchdowns": 0,
-      "gamesPlayed": 3
+      "gamesPlayed": 4
     },
     "montaricbrown": {
       "name": "Montaric Brown",
@@ -3386,7 +3386,7 @@
       "name": "Branson Combs",
       "team": "JAX",
       "touchdowns": 0,
-      "gamesPlayed": 12
+      "gamesPlayed": 13
     },
     "foyesadeoluokun": {
       "name": "Foyesade Oluokun",
@@ -3398,25 +3398,25 @@
       "name": "Antonio Johnson",
       "team": "JAX",
       "touchdowns": 0,
-      "gamesPlayed": 13
+      "gamesPlayed": 14
     },
     "jahlanitavai": {
       "name": "Jahlani Tavai",
       "team": "JAX",
       "touchdowns": 0,
-      "gamesPlayed": 11
+      "gamesPlayed": 12
     },
     "jourdanlewis": {
       "name": "Jourdan Lewis",
       "team": "JAX",
       "touchdowns": 0,
-      "gamesPlayed": 13
+      "gamesPlayed": 14
     },
     "travonwalker": {
       "name": "Travon Walker",
       "team": "JAX",
       "touchdowns": 0,
-      "gamesPlayed": 14
+      "gamesPlayed": 15
     },
     "ericmurray": {
       "name": "Eric Murray",
@@ -3440,7 +3440,7 @@
       "name": "Danny Striggow",
       "team": "JAX",
       "touchdowns": 0,
-      "gamesPlayed": 9
+      "gamesPlayed": 10
     },
     "davonhamilton": {
       "name": "DaVon Hamilton",
@@ -3482,7 +3482,7 @@
       "name": "Logan Cooke",
       "team": "JAX",
       "touchdowns": 0,
-      "gamesPlayed": 14
+      "gamesPlayed": 15
     },
     "joshallen": {
       "name": "Josh Allen",
@@ -5425,7 +5425,7 @@
     "dakprescott": {
       "name": "Dak Prescott",
       "team": "DAL",
-      "touchdowns": 34,
+      "touchdowns": 37,
       "gamesPlayed": 15
     },
     "javontewilliams": {
@@ -5438,7 +5438,7 @@
       "name": "Hunter Luepke",
       "team": "DAL",
       "touchdowns": 0,
-      "gamesPlayed": 12
+      "gamesPlayed": 13
     },
     "emaridemercado": {
       "name": "Emari Demercado",
@@ -5455,8 +5455,8 @@
     "georgepickens": {
       "name": "George Pickens",
       "team": "DAL",
-      "touchdowns": 6,
-      "gamesPlayed": 13
+      "touchdowns": 8,
+      "gamesPlayed": 14
     },
     "ryanflournoy": {
       "name": "Ryan Flournoy",
@@ -5467,20 +5467,20 @@
     "brevynspannford": {
       "name": "Brevyn Spann-Ford",
       "team": "DAL",
-      "touchdowns": 1,
+      "touchdowns": 2,
       "gamesPlayed": 15
     },
     "lukeschoonmaker": {
       "name": "Luke Schoonmaker",
       "team": "DAL",
       "touchdowns": 0,
-      "gamesPlayed": 6
+      "gamesPlayed": 7
     },
     "jonathanmingo": {
       "name": "Jonathan Mingo",
       "team": "DAL",
       "touchdowns": 0,
-      "gamesPlayed": 7
+      "gamesPlayed": 8
     },
     "kavontaeturpin": {
       "name": "KaVontae Turpin",
@@ -5504,7 +5504,7 @@
       "name": "Donovan Ezeiruaku",
       "team": "DAL",
       "touchdowns": 0,
-      "gamesPlayed": 12
+      "gamesPlayed": 13
     },
     "jalenthompson": {
       "name": "Jalen Thompson",
@@ -5516,7 +5516,7 @@
       "name": "Caleb Downs",
       "team": "DAL",
       "touchdowns": 0,
-      "gamesPlayed": 14
+      "gamesPlayed": 15
     },
     "daronbland": {
       "name": "DaRon Bland",
@@ -5534,7 +5534,7 @@
       "name": "Jaishawn Barham",
       "team": "DAL",
       "touchdowns": 0,
-      "gamesPlayed": 10
+      "gamesPlayed": 11
     },
     "malachilawrence": {
       "name": "Malachi Lawrence",
@@ -5558,7 +5558,7 @@
       "name": "Kenny Clark",
       "team": "DAL",
       "touchdowns": 0,
-      "gamesPlayed": 13
+      "gamesPlayed": 14
     },
     "pjlocke": {
       "name": "P.J. Locke",
@@ -5576,19 +5576,19 @@
       "name": "Rashan Gary",
       "team": "DAL",
       "touchdowns": 0,
-      "gamesPlayed": 13
+      "gamesPlayed": 14
     },
     "cobiedurant": {
       "name": "Cobie Durant",
       "team": "DAL",
       "touchdowns": 0,
-      "gamesPlayed": 10
+      "gamesPlayed": 11
     },
     "jonathanbullard": {
       "name": "Jonathan Bullard",
       "team": "DAL",
       "touchdowns": 0,
-      "gamesPlayed": 6
+      "gamesPlayed": 7
     },
     "malikhooker": {
       "name": "Malik Hooker",
@@ -5606,13 +5606,13 @@
       "name": "Alijah Clark",
       "team": "DAL",
       "touchdowns": 0,
-      "gamesPlayed": 8
+      "gamesPlayed": 9
     },
     "jameshouston": {
       "name": "James Houston",
       "team": "DAL",
       "touchdowns": 0,
-      "gamesPlayed": 9
+      "gamesPlayed": 10
     },
     "ltoverton": {
       "name": "LT Overton",
@@ -5624,13 +5624,13 @@
       "name": "Brandon Aubrey",
       "team": "DAL",
       "touchdowns": 0,
-      "gamesPlayed": 14
+      "gamesPlayed": 15
     },
     "bryananger": {
       "name": "Bryan Anger",
       "team": "DAL",
       "touchdowns": 0,
-      "gamesPlayed": 13
+      "gamesPlayed": 14
     },
     "jaxsondart": {
       "name": "Jaxson Dart",
@@ -6830,7 +6830,7 @@
       "name": "Rayuan Lane III",
       "team": "JAX",
       "touchdowns": 2,
-      "gamesPlayed": 11
+      "gamesPlayed": 12
     },
     "tylerbadie": {
       "name": "Tyler Badie",
@@ -9326,7 +9326,7 @@
       "name": "James Mitchell",
       "team": "DAL",
       "touchdowns": 0,
-      "gamesPlayed": 2
+      "gamesPlayed": 3
     },
     "cianslone": {
       "name": "Cian Slone",
@@ -9404,7 +9404,7 @@
       "name": "Jaylon Jones",
       "team": "JAX",
       "touchdowns": 0,
-      "gamesPlayed": 4
+      "gamesPlayed": 5
     },
     "colevanlanen": {
       "name": "Cole Van Lanen",
@@ -9500,7 +9500,7 @@
       "name": "Marist Liufau",
       "team": "DAL",
       "touchdowns": 0,
-      "gamesPlayed": 4
+      "gamesPlayed": 5
     },
     "tylerguyton": {
       "name": "Tyler Guyton",
@@ -10753,6 +10753,18 @@
     "cedrickwilsonjr": {
       "name": "Cedrick Wilson Jr.",
       "team": "DET",
+      "touchdowns": 0,
+      "gamesPlayed": 1
+    },
+    "keithtaylor": {
+      "name": "Keith Taylor",
+      "team": "JAX",
+      "touchdowns": 0,
+      "gamesPlayed": 1
+    },
+    "tommydunnjr": {
+      "name": "Tommy Dunn Jr.",
+      "team": "DAL",
       "touchdowns": 0,
       "gamesPlayed": 1
     },
