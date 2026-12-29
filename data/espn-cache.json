@@ -79972,6 +79972,344 @@
           "touchdowns": 0
         }
       }
+    },
+    "401873155": {
+      "final": true,
+      "week": 16,
+      "home": "DET",
+      "away": "NYG",
+      "players": {
+        "jjmccarthy": {
+          "name": "J.J. McCarthy",
+          "team": "NYG",
+          "touchdowns": 1
+        },
+        "jameiswinston": {
+          "name": "Jameis Winston",
+          "team": "NYG",
+          "touchdowns": 0
+        },
+        "tyronetracyjr": {
+          "name": "Tyrone Tracy Jr.",
+          "team": "NYG",
+          "touchdowns": 0
+        },
+        "camskattebo": {
+          "name": "Cam Skattebo",
+          "team": "NYG",
+          "touchdowns": 0
+        },
+        "devinsingletary": {
+          "name": "Devin Singletary",
+          "team": "NYG",
+          "touchdowns": 0
+        },
+        "maliknabers": {
+          "name": "Malik Nabers",
+          "team": "NYG",
+          "touchdowns": 0
+        },
+        "isaiahlikely": {
+          "name": "Isaiah Likely",
+          "team": "NYG",
+          "touchdowns": 1
+        },
+        "jalinhyatt": {
+          "name": "Jalin Hyatt",
+          "team": "NYG",
+          "touchdowns": 0
+        },
+        "malachifields": {
+          "name": "Malachi Fields",
+          "team": "NYG",
+          "touchdowns": 0
+        },
+        "xaviergipson": {
+          "name": "Xavier Gipson",
+          "team": "NYG",
+          "touchdowns": 0
+        },
+        "dawuanesmoot": {
+          "name": "Dawuane Smoot",
+          "team": "NYG",
+          "touchdowns": 0
+        },
+        "andrewthomas": {
+          "name": "Andrew Thomas",
+          "team": "NYG",
+          "touchdowns": 0
+        },
+        "kayvonthibodeaux": {
+          "name": "Kayvon Thibodeaux",
+          "team": "NYG",
+          "touchdowns": 0
+        },
+        "arvellreese": {
+          "name": "Arvell Reese",
+          "team": "NYG",
+          "touchdowns": 0
+        },
+        "jevonholland": {
+          "name": "Jevon Holland",
+          "team": "NYG",
+          "touchdowns": 0
+        },
+        "ardariuswashington": {
+          "name": "Ar'Darius Washington",
+          "team": "NYG",
+          "touchdowns": 0
+        },
+        "coltonhood": {
+          "name": "Colton Hood",
+          "team": "NYG",
+          "touchdowns": 0
+        },
+        "abdulcarter": {
+          "name": "Abdul Carter",
+          "team": "NYG",
+          "touchdowns": 0
+        },
+        "djreader": {
+          "name": "DJ Reader",
+          "team": "NYG",
+          "touchdowns": 0
+        },
+        "druphillips": {
+          "name": "Dru Phillips",
+          "team": "NYG",
+          "touchdowns": 0
+        },
+        "micahmcfadden": {
+          "name": "Micah McFadden",
+          "team": "NYG",
+          "touchdowns": 0
+        },
+        "elijahcampbell": {
+          "name": "Elijah Campbell",
+          "team": "NYG",
+          "touchdowns": 0
+        },
+        "malikharrison": {
+          "name": "Malik Harrison",
+          "team": "NYG",
+          "touchdowns": 0
+        },
+        "zairebarnes": {
+          "name": "Zaire Barnes",
+          "team": "NYG",
+          "touchdowns": 0
+        },
+        "bobbyjamisontravis": {
+          "name": "Bobby Jamison-Travis",
+          "team": "NYG",
+          "touchdowns": 0
+        },
+        "tylernubin": {
+          "name": "Tyler Nubin",
+          "team": "NYG",
+          "touchdowns": 0
+        },
+        "shelbyharris": {
+          "name": "Shelby Harris",
+          "team": "NYG",
+          "touchdowns": 0
+        },
+        "nicjones": {
+          "name": "Nic Jones",
+          "team": "NYG",
+          "touchdowns": 0
+        },
+        "cjokoye": {
+          "name": "CJ Okoye",
+          "team": "NYG",
+          "touchdowns": 0
+        },
+        "dariusalexander": {
+          "name": "Darius Alexander",
+          "team": "NYG",
+          "touchdowns": 0
+        },
+        "korieblack": {
+          "name": "Korie Black",
+          "team": "NYG",
+          "touchdowns": 0
+        },
+        "jackkelly": {
+          "name": "Jack Kelly",
+          "team": "NYG",
+          "touchdowns": 0
+        },
+        "vonmiller": {
+          "name": "Von Miller",
+          "team": "NYG",
+          "touchdowns": 0
+        },
+        "bensauls": {
+          "name": "Ben Sauls",
+          "team": "NYG",
+          "touchdowns": 0
+        },
+        "jordanstout": {
+          "name": "Jordan Stout",
+          "team": "NYG",
+          "touchdowns": 0
+        },
+        "jaredgoff": {
+          "name": "Jared Goff",
+          "team": "DET",
+          "touchdowns": 1
+        },
+        "jahmyrgibbs": {
+          "name": "Jahmyr Gibbs",
+          "team": "DET",
+          "touchdowns": 2
+        },
+        "sionevaki": {
+          "name": "Sione Vaki",
+          "team": "DET",
+          "touchdowns": 0
+        },
+        "jamesonwilliams": {
+          "name": "Jameson Williams",
+          "team": "DET",
+          "touchdowns": 0
+        },
+        "jacobsaylors": {
+          "name": "Jacob Saylors",
+          "team": "DET",
+          "touchdowns": 0
+        },
+        "amonrastbrown": {
+          "name": "Amon-Ra St. Brown",
+          "team": "DET",
+          "touchdowns": 0
+        },
+        "samlaporta": {
+          "name": "Sam LaPorta",
+          "team": "DET",
+          "touchdowns": 0
+        },
+        "cedrickwilsonjr": {
+          "name": "Cedrick Wilson Jr.",
+          "team": "DET",
+          "touchdowns": 0
+        },
+        "brockwright": {
+          "name": "Brock Wright",
+          "team": "DET",
+          "touchdowns": 0
+        },
+        "larryborom": {
+          "name": "Larry Borom",
+          "team": "DET",
+          "touchdowns": 0
+        },
+        "devinwhite": {
+          "name": "Devin White",
+          "team": "DET",
+          "touchdowns": 0
+        },
+        "derrickbarnes": {
+          "name": "Derrick Barnes",
+          "team": "DET",
+          "touchdowns": 0
+        },
+        "brianbranch": {
+          "name": "Brian Branch",
+          "team": "DET",
+          "touchdowns": 0
+        },
+        "trevornowaske": {
+          "name": "Trevor Nowaske",
+          "team": "DET",
+          "touchdowns": 0
+        },
+        "rockyasin": {
+          "name": "Rock Ya-Sin",
+          "team": "DET",
+          "touchdowns": 0
+        },
+        "rogermccreary": {
+          "name": "Roger McCreary",
+          "team": "DET",
+          "touchdowns": 0
+        },
+        "bobbywagner": {
+          "name": "Bobby Wagner",
+          "team": "DET",
+          "touchdowns": 0
+        },
+        "alimmcneill": {
+          "name": "Alim McNeill",
+          "team": "DET",
+          "touchdowns": 0
+        },
+        "djwonnum": {
+          "name": "DJ Wonnum",
+          "team": "DET",
+          "touchdowns": 0
+        },
+        "kerbyjoseph": {
+          "name": "Kerby Joseph",
+          "team": "DET",
+          "touchdowns": 0
+        },
+        "djreed": {
+          "name": "D.J. Reed",
+          "team": "DET",
+          "touchdowns": 0
+        },
+        "khalildorsey": {
+          "name": "Khalil Dorsey",
+          "team": "DET",
+          "touchdowns": 0
+        },
+        "derrickmoore": {
+          "name": "Derrick Moore",
+          "team": "DET",
+          "touchdowns": 0
+        },
+        "ahmedhassanein": {
+          "name": "Ahmed Hassanein",
+          "team": "DET",
+          "touchdowns": 0
+        },
+        "chuckclark": {
+          "name": "Chuck Clark",
+          "team": "DET",
+          "touchdowns": 0
+        },
+        "kjbritt": {
+          "name": "K.J. Britt",
+          "team": "DET",
+          "touchdowns": 0
+        },
+        "tylerlacy": {
+          "name": "Tyler Lacy",
+          "team": "DET",
+          "touchdowns": 0
+        },
+        "andrecisco": {
+          "name": "Andre Cisco",
+          "team": "DET",
+          "touchdowns": 0
+        },
+        "christianizien": {
+          "name": "Christian Izien",
+          "team": "DET",
+          "touchdowns": 0
+        },
+        "jakebates": {
+          "name": "Jake Bates",
+          "team": "DET",
+          "touchdowns": 0
+        },
+        "jackfox": {
+          "name": "Jack Fox",
+          "team": "DET",
+          "touchdowns": 0
+        }
+      }
     }
   }
 }
