@@ -80310,6 +80310,329 @@
           "touchdowns": 0
         }
       }
+    },
+    "401873156": {
+      "final": true,
+      "week": 17,
+      "home": "CIN",
+      "away": "BAL",
+      "players": {
+        "jacobybrissett": {
+          "name": "Jacoby Brissett",
+          "team": "BAL",
+          "touchdowns": 1
+        },
+        "derrickhenry": {
+          "name": "Derrick Henry",
+          "team": "BAL",
+          "touchdowns": 2
+        },
+        "zayflowers": {
+          "name": "Zay Flowers",
+          "team": "BAL",
+          "touchdowns": 0
+        },
+        "justicehill": {
+          "name": "Justice Hill",
+          "team": "BAL",
+          "touchdowns": 0
+        },
+        "matthibner": {
+          "name": "Matt Hibner",
+          "team": "BAL",
+          "touchdowns": 0
+        },
+        "jakobilane": {
+          "name": "Ja'Kobi Lane",
+          "team": "BAL",
+          "touchdowns": 0
+        },
+        "gagelarvadain": {
+          "name": "Gage Larvadain",
+          "team": "BAL",
+          "touchdowns": 1
+        },
+        "joshcuevas": {
+          "name": "Josh Cuevas",
+          "team": "BAL",
+          "touchdowns": 0
+        },
+        "markandrews": {
+          "name": "Mark Andrews",
+          "team": "BAL",
+          "touchdowns": 0
+        },
+        "roquansmith": {
+          "name": "Roquan Smith",
+          "team": "BAL",
+          "touchdowns": 0
+        },
+        "kvonwallace": {
+          "name": "K'Von Wallace",
+          "team": "BAL",
+          "touchdowns": 0
+        },
+        "tjtampajr": {
+          "name": "T.J. Tampa Jr.",
+          "team": "BAL",
+          "touchdowns": 0
+        },
+        "malakistarks": {
+          "name": "Malaki Starks",
+          "team": "BAL",
+          "touchdowns": 0
+        },
+        "teddyebuchanan": {
+          "name": "Teddye Buchanan",
+          "team": "BAL",
+          "touchdowns": 0
+        },
+        "chandlerrivers": {
+          "name": "Chandler Rivers",
+          "team": "BAL",
+          "touchdowns": 0
+        },
+        "trentonsimpson": {
+          "name": "Trenton Simpson",
+          "team": "BAL",
+          "touchdowns": 0
+        },
+        "rayshawnjenkins": {
+          "name": "Rayshawn Jenkins",
+          "team": "BAL",
+          "touchdowns": 0
+        },
+        "nnamdimadubuike": {
+          "name": "Nnamdi Madubuike",
+          "team": "BAL",
+          "touchdowns": 0
+        },
+        "ethanburke": {
+          "name": "Ethan Burke",
+          "team": "BAL",
+          "touchdowns": 0
+        },
+        "natewiggins": {
+          "name": "Nate Wiggins",
+          "team": "BAL",
+          "touchdowns": 0
+        },
+        "travisjones": {
+          "name": "Travis Jones",
+          "team": "BAL",
+          "touchdowns": 0
+        },
+        "kaimonrucker": {
+          "name": "Kaimon Rucker",
+          "team": "BAL",
+          "touchdowns": 0
+        },
+        "zionyoung": {
+          "name": "Zion Young",
+          "team": "BAL",
+          "touchdowns": 0
+        },
+        "calaiscampbell": {
+          "name": "Calais Campbell",
+          "team": "BAL",
+          "touchdowns": 0
+        },
+        "tylerloop": {
+          "name": "Tyler Loop",
+          "team": "BAL",
+          "touchdowns": 0
+        },
+        "broderickwashingtonjr": {
+          "name": "Broderick Washington Jr.",
+          "team": "BAL",
+          "touchdowns": 0
+        },
+        "jayhigginsiv": {
+          "name": "Jay Higgins IV",
+          "team": "BAL",
+          "touchdowns": 0
+        },
+        "keondrejackson": {
+          "name": "Keondre Jackson",
+          "team": "BAL",
+          "touchdowns": 0
+        },
+        "adisaisaac": {
+          "name": "Adisa Isaac",
+          "team": "BAL",
+          "touchdowns": 0
+        },
+        "devinduvernay": {
+          "name": "Devin Duvernay",
+          "team": "BAL",
+          "touchdowns": 0
+        },
+        "ryaneckley": {
+          "name": "Ryan Eckley",
+          "team": "BAL",
+          "touchdowns": 0
+        },
+        "joeburrow": {
+          "name": "Joe Burrow",
+          "team": "CIN",
+          "touchdowns": 4
+        },
+        "samajeperine": {
+          "name": "Samaje Perine",
+          "team": "CIN",
+          "touchdowns": 0
+        },
+        "chasebrown": {
+          "name": "Chase Brown",
+          "team": "CIN",
+          "touchdowns": 0
+        },
+        "colbieyoung": {
+          "name": "Colbie Young",
+          "team": "CIN",
+          "touchdowns": 0
+        },
+        "jamarrchase": {
+          "name": "Ja'Marr Chase",
+          "team": "CIN",
+          "touchdowns": 3
+        },
+        "teehiggins": {
+          "name": "Tee Higgins",
+          "team": "CIN",
+          "touchdowns": 0
+        },
+        "mikegesicki": {
+          "name": "Mike Gesicki",
+          "team": "CIN",
+          "touchdowns": 0
+        },
+        "andreiiosivas": {
+          "name": "Andrei Iosivas",
+          "team": "CIN",
+          "touchdowns": 1
+        },
+        "drewsample": {
+          "name": "Drew Sample",
+          "team": "CIN",
+          "touchdowns": 0
+        },
+        "dohntemeyers": {
+          "name": "Dohnte Meyers",
+          "team": "CIN",
+          "touchdowns": 0
+        },
+        "jackkiser": {
+          "name": "Jack Kiser",
+          "team": "CIN",
+          "touchdowns": 0
+        },
+        "demetriusknightjr": {
+          "name": "Demetrius Knight Jr.",
+          "team": "CIN",
+          "touchdowns": 0
+        },
+        "djivey": {
+          "name": "DJ Ivey",
+          "team": "CIN",
+          "touchdowns": 0
+        },
+        "russyeast": {
+          "name": "Russ Yeast",
+          "team": "CIN",
+          "touchdowns": 0
+        },
+        "jordanbattle": {
+          "name": "Jordan Battle",
+          "team": "CIN",
+          "touchdowns": 0
+        },
+        "dexterlawrenceii": {
+          "name": "Dexter Lawrence II",
+          "team": "CIN",
+          "touchdowns": 0
+        },
+        "boyemafe": {
+          "name": "Boye Mafe",
+          "team": "CIN",
+          "touchdowns": 0
+        },
+        "barrettcarter": {
+          "name": "Barrett Carter",
+          "team": "CIN",
+          "touchdowns": 0
+        },
+        "joegilesharris": {
+          "name": "Joe Giles-Harris",
+          "team": "CIN",
+          "touchdowns": 0
+        },
+        "jonathanallen": {
+          "name": "Jonathan Allen",
+          "team": "CIN",
+          "touchdowns": 0
+        },
+        "djturnerii": {
+          "name": "DJ Turner II",
+          "team": "CIN",
+          "touchdowns": 0
+        },
+        "joshnewton": {
+          "name": "Josh Newton",
+          "team": "CIN",
+          "touchdowns": 0
+        },
+        "bjhill": {
+          "name": "B.J. Hill",
+          "team": "CIN",
+          "touchdowns": 0
+        },
+        "pjjules": {
+          "name": "PJ Jules",
+          "team": "CIN",
+          "touchdowns": 0
+        },
+        "buddupree": {
+          "name": "Bud Dupree",
+          "team": "CIN",
+          "touchdowns": 0
+        },
+        "orenburks": {
+          "name": "Oren Burks",
+          "team": "CIN",
+          "touchdowns": 0
+        },
+        "tjslatonjr": {
+          "name": "T.J. Slaton Jr.",
+          "team": "CIN",
+          "touchdowns": 0
+        },
+        "bryancook": {
+          "name": "Bryan Cook",
+          "team": "CIN",
+          "touchdowns": 0
+        },
+        "mylesmurphy": {
+          "name": "Myles Murphy",
+          "team": "CIN",
+          "touchdowns": 0
+        },
+        "tahjbrooks": {
+          "name": "Tahj Brooks",
+          "team": "CIN",
+          "touchdowns": 0
+        },
+        "evanmcpherson": {
+          "name": "Evan McPherson",
+          "team": "CIN",
+          "touchdowns": 0
+        },
+        "ryanrehkow": {
+          "name": "Ryan Rehkow",
+          "team": "CIN",
+          "touchdowns": 0
+        }
+      }
     }
   }
 }
